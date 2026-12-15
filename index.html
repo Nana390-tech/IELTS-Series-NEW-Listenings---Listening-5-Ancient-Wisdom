@@ -1,0 +1,1122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>IELTS Listening 4 · Maple Woods</title>
+<meta name="claude:search" content="An interactive IELTS Listening practice test with four recordings and 40 self-marking questions: notes, multiple choice, two choose-two pairs and matching. Students warm up with vocabulary flip cards, see why each wrong answer is wrong, replay the exact moment in the recording, and get a mistake profile, band score and certificate. Animated autumn forest design with falling maple leaves and a dripping syrup jar.">
+<style>
+:root{
+  --deep:#1b2e1f; --navy:#8c1c13; --ocean:#d62828; --aqua:#fcbf49; --aqua2:#ffe2a8;
+  --coral:#d62828; --coral2:#f77f00; --sun:#fcbf49; --lime:#52b788; --violet:#8b5cf6;
+  --ink:#24180f; --soft:#fff7ec; --card:#ffffff; --line:#f1dcc0;
+  --ok:#14b86a; --bad:#ef3b5d; --amber:#f59e0b;
+  --r:18px;
+}
+*{box-sizing:border-box}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:"Segoe UI","Trebuchet MS",Tahoma,Arial,sans-serif;font-size:18px;line-height:1.55;color:var(--ink);
+  background:linear-gradient(180deg,#fdf0dc 0%,#fffaf1 40%,#eef7ee 100%);min-height:100vh}
+.ar{font-family:Tahoma,"Segoe UI",Arial,sans-serif;direction:rtl;unicode-bidi:isolate}
+button{font-family:inherit;font-size:inherit;cursor:pointer}
+input,select{font-family:inherit}
+
+/* ===== top bar ===== */
+.top{position:sticky;top:0;z-index:50;background:linear-gradient(90deg,var(--deep),#2d6a4f 45%,var(--navy));color:#fff;box-shadow:0 4px 18px rgba(27,46,31,.4)}
+.top-in{max-width:1150px;margin:0 auto;display:flex;align-items:center;gap:12px;padding:10px 16px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:.3px}
+.brand .logo{width:38px;height:38px;border-radius:12px;background:linear-gradient(135deg,var(--aqua),var(--coral));display:grid;place-items:center;font-size:22px;animation:bob 3s ease-in-out infinite}
+.brand small{display:block;font-weight:600;font-size:12px;opacity:.8;letter-spacing:1px}
+.nav{display:flex;gap:5px;flex-wrap:wrap;margin-left:auto}
+.nav button{background:rgba(255,255,255,.1);color:#fff;border:1px solid rgba(255,255,255,.18);padding:6px 10px;border-radius:999px;font-size:14px;font-weight:700;transition:.2s}
+.nav button:hover{background:rgba(255,255,255,.22);transform:translateY(-1px)}
+.nav button.on{background:linear-gradient(90deg,var(--aqua),var(--aqua2));color:var(--deep);border-color:transparent}
+.nav button .tick{color:var(--lime);margin-left:4px}
+.tools{display:flex;gap:6px}
+.tools button{background:var(--sun);color:var(--deep);border:0;border-radius:10px;padding:7px 11px;font-weight:800;font-size:15px}
+.tools button.arbtn{background:#fff;min-width:42px}
+.tools button.arbtn.on{background:var(--lime)}
+.prog{height:6px;background:rgba(255,255,255,.15)}
+.prog i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--aqua),var(--sun),var(--coral));transition:width .4s}
+
+main{max-width:1150px;margin:0 auto;padding:22px 16px 120px}
+.view{display:none;animation:rise .45s ease}
+.view.on{display:block}
+@keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@keyframes bob{0%,100%{transform:translateY(0) rotate(-4deg)}50%{transform:translateY(-4px) rotate(4deg)}}
+
+/* ===== hero ===== */
+.hero{position:relative;overflow:hidden;border-radius:28px;min-height:440px;color:#fff;
+  background:radial-gradient(circle at 78% 30%,#ffd166 0%,rgba(255,209,102,0) 35%),linear-gradient(170deg,#f77f00 0%,#d62828 40%,#8c1c13 70%,#1b2e1f 100%);box-shadow:0 18px 40px rgba(140,28,19,.35)}
+.hero-txt{position:relative;z-index:4;padding:38px 36px 0;max-width:640px}
+.pill{display:inline-block;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.35);border-radius:999px;padding:4px 14px;font-size:14px;font-weight:700;letter-spacing:1px}
+.hero h1{font-size:50px;line-height:1.05;margin:14px 0 8px;font-weight:900;text-shadow:0 4px 18px rgba(40,10,5,.45)}
+.hero h1 span{color:#ffd166;text-shadow:0 0 18px rgba(252,191,73,.55),0 4px 18px rgba(40,10,5,.45)}
+.hero p{font-size:19px;opacity:.97;margin:0 0 18px;text-shadow:0 2px 8px rgba(40,10,5,.35)}
+.cta{display:flex;gap:10px;flex-wrap:wrap}
+.btn{border:0;border-radius:14px;padding:12px 20px;font-weight:800;font-size:17px;transition:.2s;box-shadow:0 6px 0 rgba(0,0,0,.15)}
+.btn:hover{transform:translateY(-2px)}
+.btn:active{transform:translateY(2px);box-shadow:0 2px 0 rgba(0,0,0,.15)}
+.btn.sun{background:var(--sun);color:var(--deep)}
+.btn.coral{background:linear-gradient(90deg,var(--coral),var(--coral2));color:#fff}
+.btn.aqua{background:linear-gradient(90deg,var(--aqua),var(--aqua2));color:var(--deep)}
+.btn.ghost{background:rgba(255,255,255,.15);color:#fff;border:2px solid rgba(255,255,255,.5);box-shadow:none}
+.btn.navy{background:var(--deep);color:#fff}
+.btn.lime{background:var(--lime);color:var(--deep)}
+.btn.white{background:#fff;color:var(--navy);border:2px solid var(--line);box-shadow:0 4px 0 var(--line)}
+.leaf{position:absolute;top:-60px;z-index:3;animation:fall linear infinite;filter:drop-shadow(0 3px 4px rgba(0,0,0,.25))}
+@keyframes fall{0%{transform:translate(0,0) rotate(0)}25%{transform:translate(40px,130px) rotate(90deg)}50%{transform:translate(-20px,260px) rotate(200deg)}75%{transform:translate(50px,380px) rotate(290deg)}100%{transform:translate(0,520px) rotate(380deg)}}
+.trees{position:absolute;left:0;right:0;bottom:0;height:170px;z-index:2}
+.jar{position:absolute;z-index:3;right:9%;top:120px;width:150px;animation:sway2 5s ease-in-out infinite}
+@keyframes sway2{0%,100%{transform:rotate(-3deg)}50%{transform:rotate(3deg)}}
+.drip{animation:drip 2.4s ease-in infinite;transform-origin:top}
+@keyframes drip{0%{transform:translateY(0) scale(.4);opacity:0}20%{opacity:1}80%{transform:translateY(46px) scale(1);opacity:1}100%{transform:translateY(54px) scale(1);opacity:0}}
+@media(max-width:900px){.jar{width:100px;right:3%;top:250px;opacity:.85}}
+
+/* ===== cards ===== */
+.grid{display:grid;gap:16px}
+.g4{grid-template-columns:repeat(4,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+@media(max-width:900px){.g4{grid-template-columns:repeat(2,1fr)}.hero h1{font-size:38px}.whale{width:200px;top:230px;opacity:.7}}
+@media(max-width:620px){.g4,.g2{grid-template-columns:1fr}.hero-txt{padding:26px 20px 0}}
+.card{background:var(--card);border-radius:var(--r);padding:20px;box-shadow:0 8px 24px rgba(110,60,20,.09);border:1px solid #f6e6d0}
+.pcard{position:relative;overflow:hidden;border-radius:22px;padding:20px;color:#fff;cursor:pointer;transition:.25s;min-height:170px}
+.pcard:hover{transform:translateY(-5px) rotate(-.5deg);box-shadow:0 16px 30px rgba(0,0,0,.2)}
+.pcard .big{font-size:42px;position:absolute;right:14px;bottom:6px;opacity:.9;animation:bob 3.5s ease-in-out infinite}
+.pcard h3{margin:0 0 4px;font-size:22px}
+.pcard p{margin:0;font-size:15px;opacity:.95;max-width:80%}
+.pc1{background:linear-gradient(135deg,#2d6a4f,#52b788)}
+.pc2{background:linear-gradient(135deg,#f77f00,#fcbf49)}
+.pc3{background:linear-gradient(135deg,#d62828,#f77f00)}
+.pc4{background:linear-gradient(135deg,#8c1c13,#1b2e1f)}
+.sec-title{display:flex;align-items:center;gap:12px;margin:30px 0 14px}
+.sec-title h2{margin:0;font-size:28px}
+.sec-title .ico{width:48px;height:48px;border-radius:15px;display:grid;place-items:center;font-size:26px;color:#fff;background:linear-gradient(135deg,var(--ocean),var(--coral))}
+.howto li{margin:6px 0}
+.note-ar{display:none;margin-top:6px;color:#5a4632;font-size:17px}
+body.showar .note-ar{display:block}
+
+/* ===== warm-up ===== */
+.wtabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}
+.wtabs button{border:2px solid var(--line);background:#fff;border-radius:999px;padding:8px 16px;font-weight:800;color:var(--navy)}
+.wtabs button.on{background:var(--navy);color:#fff;border-color:var(--navy)}
+.words{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:12px}
+.word{perspective:900px;height:130px;cursor:pointer}
+.word .in{position:relative;width:100%;height:100%;transition:transform .6s;transform-style:preserve-3d}
+.word.flip .in{transform:rotateY(180deg)}
+.word .f,.word .b{position:absolute;inset:0;border-radius:16px;padding:14px;backface-visibility:hidden;display:flex;flex-direction:column;justify-content:center}
+.word .f{background:linear-gradient(135deg,#fff,#fdf3e3);border:2px solid #efd4b0}
+.word .f b{font-size:21px;color:var(--navy)}
+.word .f span{font-size:14px;color:#6b5a48}
+.word .b{transform:rotateY(180deg);background:linear-gradient(135deg,var(--deep),var(--ocean));color:#fff}
+.word .b .ar{font-size:22px;font-weight:700;color:var(--sun)}
+.word .b small{font-size:14px;opacity:.9}
+.predict{margin-top:20px}
+.pq{display:flex;align-items:center;gap:10px;flex-wrap:wrap;padding:12px 14px;border-radius:14px;background:#fffaf6;border:1px solid var(--line);margin:8px 0}
+.pq .n{background:var(--coral);color:#fff;font-weight:800;border-radius:10px;padding:2px 10px}
+.pq .txt{flex:1;min-width:220px}
+.pq .chips{display:flex;gap:6px;flex-wrap:wrap}
+.chip{border:2px solid var(--line);background:#fff;border-radius:999px;padding:4px 12px;font-size:15px;font-weight:700;color:var(--navy)}
+.chip.right{background:var(--ok);border-color:var(--ok);color:#fff;animation:pop .35s}
+.chip.wrong{background:#ffe3e8;border-color:var(--bad);color:var(--bad);animation:shake .35s}
+@keyframes pop{50%{transform:scale(1.15)}}
+@keyframes shake{25%{transform:translateX(-4px)}75%{transform:translateX(4px)}}
+.why{width:100%;font-size:15px;color:#5a4632;display:none}
+.pq.done .why{display:block}
+.tipbox{border-left:6px solid var(--sun);background:#fffbea;border-radius:12px;padding:12px 16px;margin:12px 0}
+
+/* ===== test ===== */
+.phead{border-radius:24px;padding:22px 24px;color:#fff;position:relative;overflow:hidden;margin-bottom:16px}
+.phead h2{margin:0;font-size:30px}
+.phead p{margin:4px 0 0;opacity:.95}
+.phead .emo{position:absolute;right:20px;top:50%;transform:translateY(-50%);font-size:60px;animation:bob 3s ease-in-out infinite}
+.player{display:flex;align-items:center;gap:12px;flex-wrap:wrap;background:#fff;border-radius:18px;padding:12px 16px;box-shadow:0 8px 20px rgba(110,60,20,.1);margin-bottom:16px;border:2px solid #f4e2c9}
+.play{width:56px;height:56px;border-radius:50%;border:0;background:linear-gradient(135deg,var(--coral),var(--coral2));color:#fff;font-size:24px;box-shadow:0 6px 14px rgba(230,57,120,.4);transition:.2s}
+.play:hover{transform:scale(1.07)}
+.play.playing{animation:pulse 1.2s infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(230,57,120,.55)}100%{box-shadow:0 0 0 18px rgba(230,57,120,0)}}
+.track{flex:1;min-width:180px}
+.bar{height:12px;border-radius:999px;background:#fde6d8;position:relative;cursor:pointer;overflow:hidden}
+.bar i{position:absolute;left:0;top:0;bottom:0;width:0;background:linear-gradient(90deg,var(--aqua),var(--ocean),var(--coral))}
+.time{font-size:14px;color:#6b5a48;margin-top:4px;display:flex;justify-content:space-between}
+.eq{display:flex;gap:3px;align-items:flex-end;height:26px}
+.eq b{width:5px;background:var(--aqua);border-radius:3px;height:6px}
+.playing~.eq b,.eq.on b{animation:eq .9s ease-in-out infinite}
+.eq b:nth-child(2){animation-delay:.15s}.eq b:nth-child(3){animation-delay:.3s}.eq b:nth-child(4){animation-delay:.45s}.eq b:nth-child(5){animation-delay:.6s}
+@keyframes eq{0%,100%{height:5px}50%{height:24px}}
+.speed{border:2px solid var(--line);border-radius:10px;padding:5px 8px;background:#fff;font-weight:700;color:var(--navy)}
+.small-btn{border:2px solid var(--line);background:#fff;border-radius:10px;padding:5px 10px;font-weight:700;color:var(--navy);font-size:15px}
+.aerr{display:none;width:100%;background:#fff1f3;border:1px solid #ffc2cc;border-radius:12px;padding:10px;font-size:15px}
+.qblock{background:#fff;border-radius:20px;padding:20px 22px;margin-bottom:16px;box-shadow:0 8px 22px rgba(110,60,20,.08);border:1px solid #f6e6d0}
+.qblock h3{margin:0 0 4px;font-size:20px;color:var(--navy)}
+.instr{color:#5a4632;margin:0 0 12px}
+.instr b{color:var(--coral)}
+.notes{background:linear-gradient(180deg,#fffcf9,#fff8ec);border:2px dashed #ecd0a8;border-radius:16px;padding:16px 18px}
+.notes h4{text-align:center;margin:0 0 10px;font-size:20px;letter-spacing:1px;color:var(--navy)}
+.nl{margin:10px 0;display:flex;align-items:center;flex-wrap:wrap;gap:6px}
+.nl.sub{padding-left:22px}
+.nl .lbl{font-weight:700}
+.qn{display:inline-grid;place-items:center;min-width:30px;height:30px;border-radius:9px;background:var(--navy);color:#fff;font-weight:800;font-size:15px;padding:0 6px}
+.gap{border:2px solid #ecc9a0;border-radius:10px;padding:6px 10px;font-size:17px;width:190px;background:#fff;transition:.2s;color:var(--deep);font-weight:600}
+.gap:focus{outline:none;border-color:var(--ocean);box-shadow:0 0 0 4px rgba(214,40,40,.15)}
+.gap.ok{border-color:var(--ok);background:#e8fbf1}
+.gap.bad{border-color:var(--bad);background:#fff0f3}
+.gap.warn{border-color:var(--amber);background:#fff8e6}
+.mcq{margin:14px 0;padding:12px 14px;border-radius:14px;background:#fbfdff;border:1px solid #f6e6d0}
+.mcq .stem{font-weight:700;margin-bottom:6px;display:flex;gap:8px;align-items:flex-start}
+.opt{display:flex;align-items:center;gap:10px;padding:8px 12px;margin:5px 0;border-radius:12px;border:2px solid transparent;cursor:pointer;transition:.15s;background:#fff}
+.opt:hover{border-color:#ffcfb3;background:#fff6f0}
+.opt input{width:20px;height:20px;accent-color:var(--ocean)}
+.opt .L{font-weight:800;color:var(--ocean);width:20px}
+.opt.sel{border-color:var(--ocean);background:#ffefe3}
+.opt.right{border-color:var(--ok);background:#e8fbf1}
+.opt.wrongsel{border-color:var(--bad);background:#fff0f3}
+.mark{display:inline-block;font-weight:800;margin-left:6px}
+.fb{display:none;margin-top:8px;border-radius:12px;padding:10px 14px;font-size:16px;background:#fff7f1;border-left:5px solid var(--ocean)}
+.fb.show{display:block;animation:rise .35s}
+.fb .ev{background:#fff;border-radius:10px;padding:8px 10px;margin:6px 0;border:1px solid #f6e0d3;font-style:italic}
+.fb .ev mark{background:#c9f7df;padding:0 3px;border-radius:4px;font-style:normal;font-weight:700}
+.fb .ev s{color:#c03a52}
+.fb .trap{color:#9a3412;font-size:15px}
+.whynot{background:#fff4f6;border:1px solid #ffd0d9;border-radius:10px;padding:7px 10px;margin:6px 0;font-size:16px}
+.whynot b{color:var(--bad)}
+.fbtools{margin-top:6px;display:flex;gap:8px;flex-wrap:wrap}
+.replay{background:linear-gradient(90deg,#fff3d6,#fff);border-color:#fcbf49}
+.replay:hover{background:var(--aqua);color:var(--deep)}
+.etag{display:inline-block;font-size:13px;font-weight:800;border-radius:999px;padding:2px 10px;margin-left:6px;vertical-align:middle;background:#eef2ff;color:#3730a3}
+.et-trap{background:#ffe4e6;color:#be123c}.et-spelling{background:#fef3c7;color:#92400e}.et-plural{background:#e0f2fe;color:#075985}.et-limit{background:#ede9fe;color:#5b21b6}
+.et-repeat{background:#fce7f3;color:#9d174d}.et-incomplete{background:#dcfce7;color:#166534}.et-blank{background:#f1f5f9;color:#334155}
+.prof .row span{width:260px}
+.fb .msg{font-weight:700}
+.fb.okf{border-left-color:var(--ok)}
+.fb.badf{border-left-color:var(--bad)}
+.fb.warnf{border-left-color:var(--amber)}
+.checkrow{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-top:8px}
+.pscore{font-weight:800;font-size:20px;color:var(--navy)}
+
+.vtable{width:100%;border-collapse:collapse;margin-top:6px;background:#fff;border-radius:12px;overflow:hidden}
+.vtable th{background:var(--deep);color:#fff;text-align:left;padding:8px 10px;font-size:15px;letter-spacing:.5px}
+.vtable td{border-bottom:1px solid var(--line);padding:8px 10px;vertical-align:middle}
+.box{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:6px 14px;background:#fffaf6;border:2px solid var(--line);border-radius:14px;padding:12px 16px;margin:8px 0 14px}
+.box h4{grid-column:1/-1;margin:0 0 4px;text-align:center;color:var(--navy)}
+.box div b{color:var(--ocean);display:inline-block;width:22px}
+.mrow{display:flex;align-items:center;gap:10px;flex-wrap:wrap;padding:8px 10px;border-radius:12px;margin:6px 0;background:#fffcf9;border:1px solid #f6e6d0}
+.mrow .loc{font-weight:700;min-width:150px}
+.msel{font-size:17px;font-weight:800;border:2px solid #ecc9a0;border-radius:10px;padding:6px 10px;background:#fff;color:var(--deep);min-width:76px}
+.msel.ok{border-color:var(--ok);background:#e8fbf1}.msel.bad{border-color:var(--bad);background:#fff0f3}
+.mrow .fb{width:100%}
+@media(max-width:620px){.vtable th,.vtable td{padding:6px;font-size:15px}.vtable .gap{width:120px!important}}
+/* dock */
+.dock{position:fixed;left:0;right:0;bottom:0;z-index:40;background:rgba(18,10,58,.95);backdrop-filter:blur(6px);padding:8px 10px}
+.dock-in{max-width:1150px;margin:0 auto;display:flex;gap:4px;flex-wrap:wrap;align-items:center;justify-content:center}
+.dock .d{width:30px;height:30px;border-radius:8px;border:0;background:rgba(255,255,255,.12);color:#fff;font-size:13px;font-weight:800;transition:.15s}
+.dock .d.ans{background:var(--aqua);color:var(--deep)}
+.dock .d.ok{background:var(--ok);color:#fff}
+.dock .d.bad{background:var(--bad);color:#fff}
+.dock .d.warn{background:var(--amber);color:#fff}
+.dock .sep{width:8px}
+.dock .cnt{color:#fff;font-weight:800;margin-left:10px;font-size:15px}
+
+/* results */
+.scorebig{display:flex;gap:20px;align-items:center;flex-wrap:wrap}
+.ring{width:190px;height:190px;border-radius:50%;display:grid;place-items:center;position:relative}
+.ring .c{width:150px;height:150px;border-radius:50%;background:#fff;display:grid;place-items:center;text-align:center}
+.ring .c b{font-size:44px;color:var(--navy);line-height:1}
+.ring .c span{font-size:15px;color:#6b5a48}
+.band{font-size:64px;font-weight:900;background:linear-gradient(90deg,var(--coral),var(--sun));-webkit-background-clip:text;background-clip:text;color:transparent;line-height:1}
+.bars .row{display:flex;align-items:center;gap:10px;margin:8px 0}
+.bars .row span{width:230px;font-weight:700;font-size:16px}
+.bars .track2{flex:1;height:18px;border-radius:999px;background:#fdeee4;overflow:hidden}
+.bars .track2 i{display:block;height:100%;border-radius:999px;transition:width 1s}
+.bars .row em{width:60px;text-align:right;font-style:normal;font-weight:800}
+.next li{margin:6px 0}
+table.bt{border-collapse:collapse;font-size:15px;width:100%}
+table.bt td,table.bt th{border:1px solid #f9dccb;padding:4px 8px;text-align:center}
+table.bt th{background:#fff0e6}
+table.bt tr.me td{background:#fff3c4;font-weight:800}
+
+/* certificate */
+.cert{max-width:860px;margin:0 auto;background:#fff;border-radius:22px;padding:14px;box-shadow:0 14px 40px rgba(7,26,74,.2)}
+.cert-in{border:6px double var(--ocean);border-radius:16px;padding:36px 30px;text-align:center;position:relative;overflow:hidden;
+  background:radial-gradient(circle at 10% 10%,#fdf3e3,transparent 40%),radial-gradient(circle at 90% 90%,#fff3d6,transparent 40%)}
+.cert h2{font-size:40px;margin:6px 0;color:var(--navy);letter-spacing:2px}
+.cert .nm{font-size:38px;font-weight:900;color:var(--coral);border-bottom:3px solid var(--sun);display:inline-block;padding:0 20px;margin:10px 0}
+.cert .meta{display:flex;justify-content:space-around;flex-wrap:wrap;gap:10px;margin-top:20px}
+.cert .meta div{background:#fff8ec;border-radius:12px;padding:8px 16px}
+.cert .meta b{display:block;font-size:26px;color:var(--navy)}
+.namein{font-size:18px;padding:10px 14px;border-radius:12px;border:2px solid var(--line);width:280px}
+
+footer{text-align:center;color:#6b5a48;font-size:15px;padding:20px 10px 90px}
+footer b{color:var(--navy)}
+.toast{position:fixed;left:50%;top:80px;transform:translateX(-50%) translateY(-30px);opacity:0;background:var(--deep);color:#fff;padding:12px 20px;border-radius:14px;z-index:100;transition:.35s;font-weight:700;pointer-events:none}
+.toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+#confetti{position:fixed;inset:0;pointer-events:none;z-index:99}
+.badge{display:inline-flex;align-items:center;gap:6px;background:#fff7d6;border:2px solid var(--sun);border-radius:999px;padding:4px 12px;font-weight:800;margin:4px}
+@media print{
+  body *{visibility:hidden}
+  #certPrint,#certPrint *{visibility:visible}
+  #certPrint{position:absolute;left:0;top:0;width:100%;box-shadow:none}
+  .top,.dock{display:none}
+}
+</style>
+</head>
+<body>
+<canvas id="confetti"></canvas>
+<div class="toast" id="toast"></div>
+
+<header class="top">
+  <div class="top-in">
+    <div class="brand"><div class="logo">🍁</div><div>IELTS Listening 4<small>LSC 0316 · MAPLE WOODS</small></div></div>
+    <nav class="nav" id="nav">
+      <button data-v="home" class="on">Start</button>
+      <button data-v="warm">Warm-up</button>
+      <button data-v="p1">Part 1</button>
+      <button data-v="p2">Part 2</button>
+      <button data-v="p3">Part 3</button>
+      <button data-v="p4">Part 4</button>
+      <button data-v="res">Results</button>
+    </nav>
+    <div class="tools">
+      <button class="arbtn" id="arBtn" title="Arabic help on/off">ع</button>
+      <button id="saveBtn" title="Save your answers to a file">💾 Save</button>
+      <button id="loadBtn" title="Load answers from a file">📂 Load</button>
+      <input type="file" id="loadFile" accept=".json,application/json" hidden>
+    </div>
+  </div>
+  <div class="prog"><i id="progBar"></i></div>
+</header>
+
+<main>
+<!-- ================= HOME ================= -->
+<section class="view on" id="v-home">
+  <div class="hero">
+    <div id="sky"></div>
+    <div class="hero-txt">
+      <span class="pill">NEW BATCH 202620 · TEST 4 · NATURE &amp; PLANTS</span>
+      <h1>IELTS Listening<br><span>Maple Woods</span></h1>
+      <p>Four recordings, 40 questions. Booking a cleaning service, why hotel staff keep leaving, two sports science students on the history of sports equipment, and how sweet maple syrup is made from trees.</p>
+      <p class="note-ar ar" style="color:#fff">أربعة تسجيلات و٤٠ سؤالاً: حجز خدمة تنظيف، لماذا يترك موظفو الفنادق عملهم، طالبان يتحدثان عن تاريخ المعدات الرياضية، وكيف يُصنع شراب القيقب من الأشجار.</p>
+      <div class="cta">
+        <button class="btn sun" data-go="warm">🍁 Warm-up first</button>
+        <button class="btn navy" data-go="p1">🎧 Start Part 1</button>
+      </div>
+    </div>
+    <svg class="jar" viewBox="0 0 150 200" aria-hidden="true">
+      <path d="M60 0 h30 v12 h-30z" fill="#6b3e1f"/>
+      <ellipse class="drip" cx="75" cy="20" rx="6" ry="9" fill="#e08a1e"/>
+      <path d="M52 30 h46 v14 c18 6 26 20 26 40 v86 c0 16 -12 26 -28 26 h-42 c-16 0 -28 -10 -28 -26 v-86 c0 -20 8 -34 26 -40z" fill="rgba(255,255,255,.35)" stroke="#fff" stroke-width="3"/>
+      <path d="M30 110 c20 -8 70 8 90 -2 v62 c0 14 -10 22 -24 22 h-42 c-14 0 -24 -8 -24 -22z" fill="#e08a1e"/>
+      <rect x="40" y="120" width="70" height="40" rx="8" fill="#fff8ec"/>
+      <text x="75" y="146" text-anchor="middle" font-size="22">🍁</text>
+    </svg>
+    <svg class="trees" viewBox="0 0 1200 170" preserveAspectRatio="none" aria-hidden="true">
+      <g fill="#2d6a4f" opacity=".9"><path d="M60 170 L110 40 L160 170Z"/><path d="M200 170 L240 70 L280 170Z"/><path d="M820 170 L870 50 L920 170Z"/><path d="M960 170 L1010 30 L1060 170Z"/><path d="M1100 170 L1140 80 L1180 170Z"/></g>
+      <g fill="#8c1c13"><circle cx="420" cy="95" r="48"/><circle cx="470" cy="80" r="42"/><circle cx="640" cy="100" r="46"/><circle cx="700" cy="88" r="36"/></g>
+      <g fill="#5a3418"><rect x="440" y="110" width="14" height="60"/><rect x="665" y="115" width="14" height="55"/></g>
+      <path d="M0 170 L0 150 C200 135 400 160 600 148 C800 136 1000 158 1200 146 L1200 170Z" fill="#fffaf1"/>
+    </svg>
+  </div>
+
+  <div class="sec-title"><div class="ico">🧭</div><h2>Your four trails</h2></div>
+  <div class="grid g4">
+    <div class="pcard pc1" data-go="p1"><h3>Part 1</h3><p>Questions 1–10 · Booking a cleaning service</p><div class="big">🧽</div></div>
+    <div class="pcard pc2" data-go="p2"><h3>Part 2</h3><p>Questions 11–20 · Keeping hotel staff</p><div class="big">🏨</div></div>
+    <div class="pcard pc3" data-go="p3"><h3>Part 3</h3><p>Questions 21–30 · The history of sports equipment</p><div class="big">🏏</div></div>
+    <div class="pcard pc4" data-go="p4"><h3>Part 4</h3><p>Questions 31–40 · How maple syrup is made</p><div class="big">🍁</div></div>
+  </div>
+
+  <div class="grid g2" style="margin-top:16px">
+    <div class="card">
+      <h3 style="margin-top:0">🧭 How it works</h3>
+      <ol class="howto">
+        <li><b>Warm-up:</b> learn the key words and predict what kind of word goes in each gap.</li>
+        <li><b>Listen:</b> play each part once, like the real test, and answer as you listen.</li>
+        <li><b>Check:</b> press <i>Check Part</i> to see the exact line from the recording for every answer.</li>
+        <li><b>Results:</b> get your band score, a breakdown by question type, and your certificate.</li>
+      </ol>
+      <p class="note-ar ar">ابدأ بالإحماء، ثم استمع لكل جزء مرة واحدة وأجب. اضغط "Check Part" لترى الجملة الدقيقة من التسجيل لكل إجابة.</p>
+    </div>
+    <div class="card">
+      <h3 style="margin-top:0">💡 Exam rules to remember</h3>
+      <ul class="howto">
+        <li>Spelling counts. A wrongly spelt answer is wrong.</li>
+        <li>Obey the word limit. Too many words means the answer is wrong.</li>
+        <li>Don't repeat words that are already in the sentence.</li>
+        <li>Use <b>💾 Save</b> to keep your answers in a file and <b>📂 Load</b> to continue later.</li>
+      </ul>
+      <p class="note-ar ar">التهجئة مهمة، والتزم بعدد الكلمات المسموح، ولا تكرر الكلمات الموجودة في الجملة.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= WARM-UP ================= -->
+<section class="view" id="v-warm">
+  <div class="sec-title"><div class="ico">🌊</div><h2>Warm-up: words &amp; predictions</h2></div>
+  <p>Tap a card to flip it and see the meaning in Arabic. Then predict the <b>type of word</b> each gap needs <i>before</i> you listen.</p>
+  <p class="note-ar ar">اضغط على البطاقة لرؤية المعنى بالعربية، ثم توقّع نوع الكلمة المطلوبة في كل فراغ قبل الاستماع.</p>
+  <div class="wtabs" id="wtabs"></div>
+  <div id="wbody"></div>
+</section>
+
+<!-- ================= PARTS (filled by JS) ================= -->
+<section class="view" id="v-p1"></section>
+<section class="view" id="v-p2"></section>
+<section class="view" id="v-p3"></section>
+<section class="view" id="v-p4"></section>
+
+<!-- ================= RESULTS ================= -->
+<section class="view" id="v-res">
+  <div id="resBody"></div>
+</section>
+</main>
+
+<div class="dock"><div class="dock-in" id="dock"></div></div>
+
+<footer>
+  IELTS Listening 4 · Maple Woods · New Batch 202620 · LSC 0316<br>
+  Designed by: <b>Nazila Motahari</b>
+</footer>
+
+<script>
+/* =====================================================================
+   DATA
+   ===================================================================== */
+const PARTS = {
+ 1:{title:"Part 1", sub:"Questions 1–10 · A man phones about a cleaning service for his flat", emo:"🧽", cls:"pc1",
+    ar:"رجل يتصل بشركة تنظيف ليسأل عن خدماتها لشقته."},
+ 2:{title:"Part 2", sub:"Questions 11–20 · A talk on why hotel staff leave, and what helps", emo:"🏨", cls:"pc2",
+    ar:"مدرّبة تتحدث إلى مديري فنادق عن سبب ترك الموظفين لعملهم وكيف نحدّ من ذلك."},
+ 3:{title:"Part 3", sub:"Questions 21–30 · Two sports science students talk", emo:"🏏", cls:"pc3",
+    ar:"طالبان في علوم الرياضة يتحدثان عن الماضي الرياضي وتطوّر المعدات الرياضية."},
+ 4:{title:"Part 4", sub:"Questions 31–40 · A presentation on how maple syrup is made", emo:"🍁", cls:"pc4",
+    ar:"عرض تقديمي عن طريقة إنتاج شراب القيقب (Maple syrup)."}
+};
+const TWOS=[{a:21,b:22,key:"21-22",part:3,ans:["C","E"]},{a:23,b:24,key:"23-24",part:3,ans:["A","D"]}];
+const TWO=TWOS[0];
+const grpOf=n=>TWOS.find(g=>g.a===n||g.b===n);
+const WAYS_OPTS=["improving relationships and teamwork","offering incentives and financial benefits","providing career opportunities"];
+const EQUIP_OPTS=["It could cause excessive sweating.","The material was being mass-produced for another purpose.","People often needed to make their own.","It often had to be replaced.","The material was expensive.","It was unpopular among spectators.","It caused injuries.","No one using it liked it at first."];
+
+const Q = {
+ 1:{p:1,t:"gap",acc:["floor","floors"],key:"floor(s)",limit:1,
+   ev:"“Does your apartment have <s>carpets</s>? — No, I don't have any, but <mark>the floor would need cleaning</mark>.” — “Of course, we do that in every room.”",
+   trap:"He has <b>no</b> carpets. “throughout the apartment” = “in every room”."},
+ 2:{p:1,t:"gap",acc:["fridge","refrigerator"],key:"fridge",limit:1,
+   ev:"“We can clean your <s>oven</s> for you every week.” — “Actually, I hardly ever use that. But can you do the <mark>fridge</mark>?”",
+   trap:"He says no to the oven and the <s>microwave</s>."},
+ 3:{p:1,t:"gap",acc:["shirts"],key:"shirts",limit:1,
+   ev:"“It wouldn't be much, just my <mark>shirts</mark> for work that week.”",
+   trap:"“only” in the notes = “just” in the recording. Plural: shirt<b>s</b>."},
+ 4:{p:1,t:"gap",acc:["windows"],key:"windows",limit:1,
+   ev:"“If the inside of your <mark>windows</mark> need cleaning, we could do that.” — “Yes, that'd be good.”",
+   trap:"The <b>outside</b> is done by specialists. The cleaners do the <b>inside</b>."},
+ 5:{p:1,t:"gap",acc:["balcony"],key:"balcony",limit:1,
+   ev:"“We could arrange for your <s>curtains</s> to get cleaned.” — “No, they're okay. But would you be able to do something about the <mark>balcony</mark>? … it could do with a wash.”",
+   trap:"He says no to the curtains."},
+ 6:{p:1,t:"gap",acc:["electrician"],key:"electrician",limit:1,
+   ev:"“If … you need a <s>plumber</s> in a hurry … And the same thing if you need an <mark>electrician</mark>.”",
+   trap:"“plumber” is already in the notes. Watch the spelling: electric<b>ian</b>."},
+ 7:{p:1,t:"gap",acc:["dust"],key:"dust",limit:1,
+   ev:"“… capturing up to 99% of all the <mark>dust</mark> in the air. So if you're troubled by allergies, this can make a big difference.”",trap:""},
+ 8:{p:1,t:"gap",acc:["police","the police"],key:"police",limit:1,
+   ev:"“They have to undergo a security check with the <mark>police</mark> to make sure they don't have any sort of criminal background.”",
+   trap:"“background check” = “security check”."},
+ 9:{p:1,t:"gap",acc:["training"],key:"training",limit:1,
+   ev:"“We give them <mark>training</mark> for it. That lasts for two weeks.”",
+   trap:"At the end of the training they have a <s>test</s>, but the two weeks are the training."},
+ 10:{p:1,t:"gap",acc:["review","reviews"],key:"review",limit:1,
+   ev:"“We ask all our clients to complete a <mark>review</mark> of their performance after every visit and to email it to us.”",
+   trap:"“send a ___” → what do they email? A review. (“email” is how they send it.)"},
+ 11:{p:2,t:"mcq",ans:"A",stem:"Many hotel managers are unaware that their staff often leave because of",opts:["a lack of training.","long hours.","low pay."],
+   ev:"“A lot of managers think it's <s>this</s> [low pay] and <s>the long hours</s> … But what they don't realise is that <mark>it's the lack of training</mark>.”",
+   trap:"Low pay and long hours are what managers <b>already think</b>. “unaware” = “don't realise”."},
+ 12:{p:2,t:"mcq",ans:"A",stem:"What is the impact of high staff turnover on managers?",opts:["an increased workload","low morale","an inability to meet targets"],
+   ev:"“Managers <mark>may have to cover some duties</mark> while waiting for new staff to arrive.”",
+   trap:"Low morale is about the <b>remaining staff</b>, not the managers."},
+ 13:{p:2,t:"mcq",ans:"A",stem:"What mistake should managers always avoid?",opts:["failing to treat staff equally","reorganising shifts without warning","neglecting to have enough staff during busy periods"],
+   ev:"“When organising shifts, for example, make sure you <mark>never give certain staff preferential treatment</mark>.”",
+   trap:"Shifts are mentioned, but nothing about warnings. Busy periods are a result of treating staff fairly."},
+ 14:{p:2,t:"mcq",ans:"C",stem:"What unexpected benefit did Dunwich Hotel notice after improving staff retention rates?",opts:["a fall in customer complaints","an increase in loyalty club membership","a rise in spending per customer"],
+   ev:"“Not only did the level of <s>complaints fall</s>, but they also noticed <mark>a significant increase in the amount each customer spent</mark>.”",
+   trap:"Fewer complaints was the <b>aim</b>, so it wasn't unexpected. The loyalty scheme came later."},
+ 15:{p:2,t:"match",ans:"A",loc:"The Sun Club",why:{B:"No money or rewards are mentioned here.",C:"No training or promotion is mentioned here."},
+   ev:"“Junior staff at all levels are regularly invited to meetings <mark>where their ideas are welcomed</mark>.”",
+   trap:"Feeling like “partners” and having their ideas valued = better <b>relationships and teamwork</b>."},
+ 16:{p:2,t:"match",ans:"C",loc:"The Portland",why:{A:"It's about individuals with potential, not teamwork.",B:"No money or rewards are mentioned here."},
+   ev:"“A scheme for recognising talent … <mark>organising training for individuals with management potential</mark>.”",
+   trap:"“management potential” → <b>career</b> opportunities."},
+ 17:{p:2,t:"match",ans:"B",loc:"Bluewater Hotels",why:{C:"They learn something on the trip, but the trip is a <b>reward</b>.",A:"It's a reward for 50 individuals, not about teamwork."},
+   ev:"“As a reward, <mark>they're sent on an all-expenses-paid trip abroad</mark> every year.”",
+   trap:"They learn about a new beer, but the trip itself is an <b>incentive</b>."},
+ 18:{p:2,t:"match",ans:"C",loc:"Pentlow Hotels",why:{A:"It's about each person's future, not teamwork.",B:"Nothing about money here."},
+   ev:"“… working in a hotel could be worthwhile and rewarding, <mark>with good prospects</mark>, they introduced <mark>a management programme</mark>.”",
+   trap:"“rewarding” here means satisfying, not money. “prospects” = career."},
+ 19:{p:2,t:"match",ans:"B",loc:"Green Planet",why:{A:"“Caring employer”, but the help is <b>money</b> for childcare.",C:"Nothing about promotion."},
+   ev:"“The hotel began <mark>issuing vouchers to help cover the cost of childcare</mark>.”",
+   trap:"Vouchers = a <b>financial</b> benefit."},
+ 20:{p:2,t:"match",ans:"A",loc:"The Amesbury",why:{B:"Nothing about money.",C:"Nothing about career."},
+   ev:"“By creating <mark>a cooperative and supportive environment</mark>. For her, the staff are part of a large family.”",
+   trap:"“cooperative” = teamwork."},
+ 21:{p:3,t:"two",stem:"Which TWO points do Thomas and Jeanne make about Thomas's sporting activities at school?",
+   opts:["He should have felt more positive about them.","The training was too challenging for him.","He could have worked harder at them.","His parents were disappointed in him.","His fellow students admired him."],
+   ev:"C: “Perhaps they should have pushed me harder … <mark>I think I should have practised more</mark>.”<br>E: “All my classmates assumed I would achieve it. <mark>They thought I was brilliant</mark>.”",
+   trap:"His parents didn't push him, but nobody says they were <b>disappointed</b> (D)."},
+ 22:{p:3,t:"twohalf"},
+ 23:{p:3,t:"two",stem:"Which TWO feelings did Thomas experience when he was in Kenya?",
+   opts:["disbelief","relief","stress","gratitude","homesickness"],
+   ev:"A: “That must have been a huge shock.” — “<mark>I thought this can't be happening</mark>.”<br>D: “<mark>I just kept thinking how fortunate I was</mark>. What a great chance this was.”",
+   trap:"He says, “I was so <b>calm</b> about it”, so not stress (C)."},
+ 24:{p:3,t:"twohalf"},
+ 25:{p:3,t:"match",ans:"B",loc:"the table tennis bat",opt:"EQ",
+   ev:"“A factory was <mark>making rolls of the rubber in bulk for something like horse harnesses</mark> … someone realised it would make a perfect covering for the wooden bats.”",
+   trap:"“in bulk” = “mass-produced”. Horse harnesses = “another purpose”."},
+ 26:{p:3,t:"match",ans:"F",loc:"the cricket helmet",opt:"EQ",
+   ev:"“The Australian batsman who first wore it <mark>was booed and jeered by people watching</mark> because it was so ugly.”",
+   trap:"“people watching” = spectators. The <s>players getting hurt</s> is why helmets are worn, not a problem with them."},
+ 27:{p:3,t:"match",ans:"A",loc:"the cycle helmet",opt:"EQ",
+   ev:"“Serious cyclists <mark>ended up with wet hair from all the hard exercise</mark> … that's why they have large air vents in them now.”",
+   trap:"The woman in the photo is <b>proud</b> to wear it, so H (“no one liked it”) is wrong."},
+ 28:{p:3,t:"match",ans:"D",loc:"the golf club",opt:"EQ",
+   ev:"“Because a club was made entirely of wood, <mark>it would easily break and players had to get another</mark>.”",
+   trap:"“get another” = “replaced”."},
+ 29:{p:3,t:"match",ans:"C",loc:"the hockey stick",opt:"EQ",
+   ev:"“When the game started <mark>you had to produce a stick yourself</mark>. I guess they just weren't being manufactured.”",
+   trap:"“produce a stick yourself” = “make their own”."},
+ 30:{p:3,t:"match",ans:"G",loc:"the football",opt:"EQ",
+   ev:"“You can imagine <mark>the damage to players' necks</mark> when the ball was headed. How painful that must have been!”",
+   trap:"The leather let in water, so the ball got heavy and <b>hurt</b> players."},
+ 31:{p:4,t:"gap",acc:["golden"],key:"golden",limit:1,
+   ev:"“Maple syrup looks rather like <s>clear honey</s> … Maple syrup is a thick, <mark>golden</mark>, sweet-tasting liquid.”",
+   trap:"Honey is a comparison, not a colour. Listen for the colour word."},
+ 32:{p:4,t:"gap",acc:["healthy"],key:"healthy",limit:1,
+   ev:"“It provides a <mark>healthy</mark> alternative to refined sugar.”",
+   trap:"“very ___ compared to” needs an adjective."},
+ 33:{p:4,t:"gap",acc:["climate"],key:"climate",limit:1,
+   ev:"“In these areas, <mark>the climate suits the trees perfectly</mark>.”",
+   trap:"“best growing conditions and ___” → a noun: climate."},
+ 34:{p:4,t:"gap",acc:["rocks","rock","stones"],key:"rock(s)",limit:1,
+   ev:"“They boiled the liquid by placing <mark>pieces of rock</mark> that had become scorching hot from the sun into the sap.”",
+   trap:"“used hot ___” = rocks heated by the sun."},
+ 35:{p:4,t:"gap",acc:["diameter"],key:"diameter",limit:1,
+   ev:"“They cannot be used to make syrup until the trunks reach a <mark>diameter</mark> of around 25 centimetres. This can take anything up to 40 years.”",
+   trap:"Spelling: d-i-a-m-e-t-e-r."},
+ 36:{p:4,t:"gap",acc:["tube"],key:"tube",limit:1,
+   ev:"“Drilling a small hole into the trunk and inserting a <mark>tube</mark> into it that ends in a bucket.”",trap:""},
+ 37:{p:4,t:"gap",acc:["fire"],key:"fire",limit:1,
+   ev:"“The sap is poured into these. A <mark>fire</mark> is built and the pans are then heated until the sap boils.”",trap:""},
+ 38:{p:4,t:"gap",acc:["steam"],key:"steam",limit:1,
+   ev:"“The evaporation process creates large quantities of <mark>steam</mark>.”",
+   trap:"“A lot of” = “large quantities of”."},
+ 39:{p:4,t:"gap",acc:["cloudy"],key:"cloudy",limit:1,
+   ev:"“It gives the syrup a <mark>cloudy</mark> appearance and a slightly gritty taste.”",
+   trap:"“look ___” needs an adjective: cloudy."},
+ 40:{p:4,t:"gap",acc:["litre","liter"],key:"litre / liter",limit:1,
+   ev:"“It takes <s>40</s> litres of sap to produce <mark>one litre</mark> of maple syrup.”",
+   trap:"“a ___ of maple syrup” → a unit: litre (UK) / liter (US) are both correct."}
+};
+
+const TYPE_OF = n => {
+  const q=Q[n]; if(q.t==="gap") return "Note completion";
+  if(q.t==="two"||q.t==="twohalf") return "Choose TWO letters";
+  if(q.t==="match") return "Matching";
+  return "Multiple choice";
+};
+
+const WARM = {
+ 1:{words:[["domestic cleaning","تنظيف منزلي","cleaning people's homes"],["thorough","شامل / دقيق","complete and careful"],["polish","يلمّع","to rub something until it shines"],["ironing","كيّ الملابس","making clothes smooth with an iron"],["balcony","شرفة","a small outside area on a flat"],["plumber","سبّاك","a person who fixes water pipes"],["electrician","كهربائي","a person who fixes electrical things"],["allergic","لديه حساسية","becomes ill from dust, food, etc."],["references","خطابات توصية","letters from past employers"]],
+    predict:[[1,"Cleaning the ___ throughout the apartment","noun (part of a room)",["noun (part of a room)","verb","number"],"“Cleaning the …” → a thing in every room."],
+             [3,"Ironing clothes: ___ only","plural noun (type of clothes)",["plural noun (type of clothes)","adjective","place"],"“clothes … only” → which clothes? shirts, trousers …"],
+             [6,"They can organise a plumber or an ___","job (starts with a vowel)",["job (starts with a vowel)","place","number"],"“an” + a job that starts with a vowel sound."],
+             [7,"customers who are allergic to ___","noun",["noun","verb","adjective"],"“allergic to” + a noun: dust, nuts …"],
+             [10,"Customers send a ___ after each visit","noun (a document)",["noun (a document)","verb","adjective"],"“send a …” → a form, email, report, review …"]]},
+ 2:{words:[["staff turnover","معدّل دوران الموظفين","how often workers leave and must be replaced"],["retention","الاحتفاظ بالموظفين","keeping staff"],["recruit","يوظّف","to find new workers"],["morale","الروح المعنوية","how happy and confident people feel"],["preferential treatment","معاملة تفضيلية","treating some people better than others"],["shift","نوبة عمل","a period of work time"],["incentive","حافز","something that encourages you"],["voucher","قسيمة","a paper you can use instead of money"],["prospects","فرص مستقبلية","chances of success in your career"]],
+    predict:[],tip:"<b>Unaware?</b> Question 11 asks what managers <b>don't know</b>. The speaker first says what managers <i>think</i> (low pay, long hours), then gives the real answer after “But what they don't realise is …”.<br><b>Matching tip:</b> there are only three options (A–C), so each one is used <b>twice</b>."},
+ 3:{words:[["sports science","علوم الرياضة","studying the body and sport"],["professional athlete","رياضي محترف","someone paid to do sport"],["disbelief","عدم التصديق","not able to believe something"],["gratitude","امتنان","feeling thankful"],["harness","لجام / عُدّة الحصان","straps put on a horse"],["in bulk","بكميات كبيرة","a lot at once"],["booed","استُهجن","people shouted “boo” to show they didn't like it"],["air vent","فتحة تهوية","a small hole that lets air in"],["stitched","مخيط","sewn together with thread"]],
+    predict:[],tip:"<b>Feelings tip:</b> for Questions 23–24, the speaker rarely says the feeling word. Match the meaning: “I thought this can't be happening” = <b>disbelief</b>; “how fortunate I was” = <b>gratitude</b>.<br><b>Matching tip:</b> eight options, six questions, so two options are <b>not used</b>."},
+ 4:{words:[["sap","عصارة الشجرة","the liquid inside a tree"],["maple","شجرة القيقب","a tree with five-pointed leaves (Canada's symbol)"],["refined sugar","سكر مكرّر","white sugar from a factory"],["indigenous","السكان الأصليون","people who lived there first"],["bark","لحاء","the outside skin of a tree"],["diameter","القُطر","the width of a circle"],["evaporate","يتبخّر","when water turns into steam"],["steam","بخار","hot water in the air"],["gritty","محبّب / فيه حُبيبات","with small hard bits like sand"]],
+    predict:[[31,"colour described as ___","adjective (a colour)",["adjective (a colour)","noun","number"],"A colour word."],
+             [33,"best growing conditions and ___ are in Canada","noun",["noun","adjective","verb"],"“conditions and …” → another noun."],
+             [35,"Tree trunks may not have the correct ___","noun (a measurement)",["noun (a measurement)","adjective","verb"],"Trunks + “correct” → size, width, height …"],
+             [39,"makes the syrup look ___","adjective",["adjective","noun","verb"],"“look” + adjective (e.g. look dark)."],
+             [40,"needed to make a ___ of maple syrup","noun (a unit)",["noun (a unit)","adjective","verb"],"“a ___ of syrup” → a bottle, a litre …"]]}
+};
+
+const CLIP={1:[78.8,94.7],2:[94.0,109.8],3:[109.1,120.0],4:[126.7,145.3],5:[144.6,166.3],6:[211.0,226.0],7:[230.5,253.1],8:[257.1,272.5],9:[271.8,282.5],10:[286.6,297.7],11:[101.6,131.8],12:[131.1,166.4],13:[165.7,204.3],14:[203.6,242.8],15:[299.5,325.3],16:[324.6,350.3],17:[343.6,381.3],18:[380.6,406.9],19:[406.2,423.5],20:[422.8,445.0],21:[60.1,99.2],22:[60.1,99.2],23:[98.5,137.5],24:[98.5,137.5],25:[220.8,248.2],26:[253.2,278.5],27:[277.8,311.7],28:[316.3,336.1],29:[335.4,356.6],30:[355.9,382.2],31:[106.7,126.1],32:[125.4,138.6],33:[177.6,193.5],34:[231.5,251.7],35:[273.4,298.5],36:[334.2,347.0],37:[370.3,390.3],38:[389.6,401.5],39:[412.2,426.0],40:[433.6,444.7]};
+const DIS={
+ 1:{"carpets":["trap","He has <b>no</b> carpets. The cleaners do the <b>floor</b>."],"carpet":["trap","He has <b>no</b> carpets."],"surfaces":["repeat","“all surfaces” is already in the notes."],"rooms":["other","“in every room” = throughout the apartment. What do they clean? The <b>floor</b>."]},
+ 2:{"oven":["trap","He hardly ever uses the oven. He wants the <b>fridge</b> cleaned."],"microwave":["trap","He cleans the microwave himself. He wants the <b>fridge</b>."],"kitchen":["other","The kitchen is in the basic package. Every week: the <b>fridge</b>."]},
+ 3:{"shirt":["plural","“just my shirt<b>s</b> for work” (plural)."],"clothes":["repeat","“clothes” is already in the notes. Which clothes? <b>shirts</b>."],"work":["other","“shirts for work” → the answer is <b>shirts</b>."]},
+ 4:{"curtains":["trap","He says no to the curtains. Every month: the inside of the <b>windows</b>."],"window":["plural","“all the window<b>s</b>” (plural)."],"inside":["repeat","“from the inside” is already in the notes."]},
+ 5:{"curtains":["trap","He says the curtains are okay. He wants the <b>balcony</b> washed."],"floor":["trap","The floor is in the basic package. Monthly: the <b>balcony</b>."]},
+ 6:{"plumber":["repeat","“plumber” is already in the notes. The other one is an <b>electrician</b>."],"electrition":["spelling","Spelling: electric<b>ian</b>."]},
+ 7:{"air":["other","The system captures the <b>dust</b> in the air."],"allergies":["repeat","“allergic” is already in the notes. Allergic to what? <b>dust</b>."]},
+ 8:{"company":["other","The security check is done with the <b>police</b>."],"manager":["other","The security check is done with the <b>police</b>."]},
+ 9:{"test":["trap","The test comes <b>at the end</b>. The two weeks are <b>training</b>."],"tests":["trap","The test comes <b>at the end</b>. The two weeks are <b>training</b>."]},
+ 10:{"email":["trap","Email is <b>how</b> they send it. What they send is a <b>review</b>."],"message":["other","The speaker says “complete a <b>review</b>”."],"report":["other","The speaker says “a <b>review</b> of their performance”."]},
+ 31:{"gold":["form","The colour word the speaker uses is <b>golden</b> (an adjective)."],"honey":["trap","It <b>looks like</b> honey, but the colour word is <b>golden</b>."],"clear":["trap","“clear honey” is a comparison. The colour is <b>golden</b>."],"brown":["other","The speaker says “thick, <b>golden</b>, sweet-tasting”."]},
+ 32:{"natural":["other","It's natural, but “compared to refined sugar” it's <b>healthy</b>."],"sweet":["other","It's sweet, but compared to sugar it's <b>healthy</b>."],"health":["form","“very ___” needs an adjective: <b>healthy</b>."]},
+ 33:{"sun":["other","The trees need sun, but the noun the speaker uses is <b>climate</b>."],"soil":["other","The speaker says “the <b>climate</b> suits the trees”."],"weather":["other","Close in meaning, but the speaker says <b>climate</b>."]},
+ 34:{"water":["other","They heated the sap with hot <b>rocks</b>."],"fire":["trap","Fire is used <b>today</b>. Early producers used hot <b>rocks</b>."],"sun":["other","The sun heated the <b>rocks</b>, and the rocks heated the sap."]},
+ 35:{"size":["other","The speaker says “a <b>diameter</b> of around 25 centimetres”."],"height":["other","The speaker says <b>diameter</b> (width)."],"age":["trap","40 years is how long it takes. The correct <b>diameter</b> is 25 cm."],"diametre":["spelling","Spelling: diamet<b>er</b>."]},
+ 36:{"pipe":["other","Close in meaning, but the speaker says <b>tube</b>."],"hole":["trap","The hole is drilled first. The <b>tube</b> carries the sap."],"bucket":["repeat","“bucket” is already in the notes."]},
+ 37:{"pan":["repeat","“pans” are already in the notes. They're heated by a <b>fire</b>."],"pans":["repeat","“pans” are already in the notes. They're heated by a <b>fire</b>."],"heat":["other","The speaker says “a <b>fire</b> is built”."]},
+ 38:{"water":["trap","Water evaporates, and that produces <b>steam</b>."],"sugar":["other","The process creates large quantities of <b>steam</b>."],"syrup":["other","The syrup forms slowly. A lot of <b>steam</b> is produced."]},
+ 39:{"gritty":["trap","Gritty is the <b>taste</b>. How does it <b>look</b>? <b>cloudy</b>."],"dark":["other","The speaker says a <b>cloudy</b> appearance."],"thick":["other","The speaker says a <b>cloudy</b> appearance."]},
+ 40:{"40":["trap","40 litres of <b>sap</b> make one <b>litre</b> of syrup."],"bottle":["other","The speaker says “one <b>litre</b> of maple syrup”."],"liters":["plural","“a ___” → singular: litre / liter."],"litres":["plural","“a ___” → singular: litre / liter."]}
+};
+
+const WHY={
+ 11:{B:"Managers <b>already think</b> long hours are the cause.",C:"Managers <b>already think</b> low pay is the cause."},
+ 12:{B:"Low morale affects the <b>remaining staff</b>, not managers.",C:"Targets are not mentioned."},
+ 13:{B:"Shifts are mentioned, but not changing them without warning.",C:"Fair treatment means staff will help when extra staff are needed."},
+ 14:{A:"Fewer complaints was the <b>aim</b>, so it wasn't unexpected.",B:"The loyalty scheme was introduced <b>later</b>. Nothing about more members."},
+ 21:{A:"Nobody says he should have felt more positive. He felt very confident.",B:"He was the fastest. The training wasn't too hard for him.",D:"“Not at all”: his parents didn't push him, and nobody says they were disappointed."},
+ 23:{B:"Nothing in Kenya made him feel relieved.",C:"He says, “I was so <b>calm</b> about it.”",E:"He doesn't talk about missing home."},
+ 25:{A:"Sweating is about the <b>cycle helmet</b>.",H:"Nobody says players disliked it."},
+ 26:{G:"Helmets <b>stop</b> injuries. The problem was that spectators booed.",H:"It was the people <b>watching</b> who didn't like it, not the player."},
+ 27:{H:"The woman in the photo is <b>proud</b> to wear it.",G:"It didn't cause injuries. It caused wet hair (sweating)."},
+ 28:{E:"Wood wasn't expensive. The problem is that it <b>broke</b>.",C:"Players got another club. They didn't make their own."},
+ 29:{D:"Nobody says hockey sticks broke.",B:"They <b>weren't</b> being manufactured at all."},
+ 30:{D:"The balls got heavy. Nobody says they were replaced.",A:"Sweating is about the cycle helmet."}
+};
+const ETYPE={
+ form:["🔤","Wrong word form","Check the grammar around the gap: does it need -ing, an adjective, or a noun?"],
+ trap:["🪤","Fell for a trap","The speaker mentioned your answer, but changed it or used it for something else. Keep listening after the first possible answer."],
+ incomplete:["🧩","Incomplete answer","Part of the answer is missing. Check the notes: does your answer fit the gap grammatically and make sense?"],
+ repeat:["🔂","Repeated words from the question","Your answer is already printed in the notes. Write only the missing information."],
+ spelling:["✏️","Spelling","In IELTS a spelling mistake is wrong. Practise spelling the key words from the warm-up."],
+ plural:["🔢","Singular / plural","Listen for the final -s and check the grammar around the gap (a / many / were …)."],
+ limit:["📏","Too many words","Read the instruction again (ONE / TWO / THREE words) and cut extra words."],
+ other:["🎯","Missed the answer","Read the questions before you listen and underline key words, so you know what to listen for."],
+ blank:["⬜","No answer","Never leave a gap empty in the exam. A sensible guess may be right."]
+};
+
+function hearBtn(n){return `<button class="small-btn replay" data-clip="${n}" title="Play the part of the recording with the answer">🔁 Hear it again</button>`}
+let clipStop=null;
+function playClip(n){
+  const p=Q[n].p, a=audios[p], c=CLIP[n]; if(!a||!c)return;
+  Object.values(audios).forEach(x=>{if(x!==a)x.pause()});
+  if(curView!=="p"+p) go("p"+p);
+  clipStop=c[1];
+  const start=()=>{a.currentTime=c[0];a.play().catch(()=>toast("Could not play the recording here."))};
+  if(a.readyState>=1) start(); else {a.addEventListener("loadedmetadata",start,{once:true});a.load()}
+  toast("🔁 Playing the answer for Question "+n);
+}
+document.addEventListener("click",e=>{const b=e.target.closest("[data-clip]");if(b){e.stopPropagation();playClip(+b.dataset.clip)}},true);
+function typeTag(t){const T=ETYPE[t];return T?`<span class="etag et-${t}">${T[0]} ${T[1]}</span>`:""}
+/* =====================================================================
+   STATE
+   ===================================================================== */
+const S = {ans:{}, checked:{1:false,2:false,3:false,4:false}, name:"", predict:{}};
+let curView="home";
+
+/* =====================================================================
+   HELPERS
+   ===================================================================== */
+const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
+function toast(t){const e=$("#toast");e.textContent=t;e.classList.add("show");clearTimeout(e._t);e._t=setTimeout(()=>e.classList.remove("show"),2200)}
+const NUMW={zero:0,one:1,two:2,three:3,four:4,five:5,six:6,seven:7,eight:8,nine:9,ten:10,eleven:11,twelve:12,thirteen:13,fourteen:14,fifteen:15,sixteen:16,seventeen:17,eighteen:18,nineteen:19,twenty:20,"twenty two":22,"twentytwo":22,"twenty-two":22,"twenty second":22};
+function norm(s){
+  s=(s||"").toLowerCase().trim();
+  s=s.replace(/[’‘`]/g,"'").replace(/£|€|pounds?|gbp/g," ").replace(/o'clock|o clock|oclock/g,"oclock");
+  s=s.replace(/twenty[- ]second|twenty[- ]two/g,"22").replace(/\beleven\b/g,"11").replace(/\bten\b/g,"10");
+  s=s.replace(/(\d+)(st|nd|rd|th)\b/g,"$1");
+  s=s.replace(/[^a-z0-9.,/ ]/g," ").replace(/(\D)[.,]/g,"$1 ").replace(/[.,](\D|$)/g," $1").replace(/\s+/g," ").trim();
+  return s;
+}
+const STOP=["the","a","an","of","on","in","at","to","for","is","are","and"];
+function lev(a,b){const m=a.length,n=b.length,d=[...Array(m+1)].map((_,i)=>[i,...Array(n).fill(0)]);for(let j=1;j<=n;j++)d[0][j]=j;for(let i=1;i<=m;i++)for(let j=1;j<=n;j++)d[i][j]=Math.min(d[i-1][j]+1,d[i][j-1]+1,d[i-1][j-1]+(a[i-1]===b[j-1]?0:1));return d[m][n]}
+function countWords(raw){const s=norm(raw);if(!s)return 0;return s.split(" ").filter(w=>!/^\d[\d.,/]*$/.test(w)).length}
+
+// returns {st:'ok'|'warn'|'bad'|'empty', msg, type}
+function markGap(n,raw){
+  const q=Q[n]; const v=norm(raw);
+  if(!v) return {st:"empty",type:"blank",msg:`No answer. The answer is <b>${q.key}</b>.`};
+  const accN=q.acc.map(norm);
+  const words=countWords(raw);
+  const over = words>q.limit;
+  if(accN.includes(v)){
+    if(over) return {st:"warn",type:"limit",msg:`Accepted here, but it is over the word limit. In the exam write only: <b>${q.key}</b>`};
+    return {st:"ok",msg:"Correct!"};
+  }
+  if(q.half&&q.half[v]) return {st:"warn",type:"incomplete",msg:q.half[v]};
+  const core=v.split(" ").filter(w=>!STOP.includes(w)&&!(q.ex||[]).includes(w)).join(" ");
+  if(core && accN.map(a=>a.split(" ").filter(w=>!STOP.includes(w)).join(" ")).includes(core))
+    return {st:"warn",type:"limit",msg:`Accepted. In the exam write only: <b>${q.key}</b>, with no extra small words.`};
+  const D=DIS[n]||{};
+  const dk=D[v]?v:(D[core]?core:null);
+  if(dk) return {st:"bad",type:D[dk][0],msg:`The answer is <b>${q.key}</b>.`,why:D[dk][1]};
+  for(const a of accN){
+    if(v+"s"===a||v===a+"s"||v+"es"===a||v===a+"es") return {st:"bad",type:"plural",msg:`The answer is <b>${q.key}</b>.`,why:`Very close! Check singular/plural: you wrote “${esc(raw.trim())}”.`};
+  }
+  for(const a of accN){
+    const d=lev(v,a);
+    if(a.length>=4 && d>0 && d<=2) return {st:"bad",type:"spelling",msg:`The answer is <b>${q.key}</b>.`,why:`Nearly! You wrote “${esc(raw.trim())}”. Check the spelling letter by letter.`};
+  }
+  if(over) return {st:"bad",type:"limit",msg:`The answer is <b>${q.key}</b>.`,why:`Too many words. The limit is ${q.limit===1?"ONE WORD":q.limit===2?"TWO WORDS":"THREE WORDS"}${q.limit<3?" and/or a number":""}.`};
+  return {st:"bad",type:"other",msg:`The answer is <b>${q.key}</b>.`,why:`“${esc(raw.trim())}” is not what the speaker says here. Listen to the line below.`};
+}
+function esc(t){return String(t).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
+function markQ(n){
+  const q=Q[n];
+  if(q.t==="gap"){const r=markGap(n,S.ans[n]);return {pts:(r.st==="ok"||r.st==="warn")?1:0,...r}}
+  if(q.t==="mcq"||q.t==="match"){const a=S.ans[n];if(!a)return{pts:0,st:"empty",type:"blank",msg:`No answer. The answer is <b>${q.ans}</b>.`};
+    if(a===q.ans)return{pts:1,st:"ok",msg:"Correct!"};
+    const w=(WHY[n]||{})[a]||(q.t==="match"&&q.why?q.why[a]:"")||(q.t==="match"?`Listen again to what is said about <b>${q.loc}</b>.`:"");
+    return{pts:0,st:"bad",type:"trap",msg:`The answer is <b>${q.ans}</b>.`,why:w?`<b>Why not ${a}?</b> ${w}`:""}}
+  if(q.t==="two"||q.t==="twohalf"){
+    const TWO=grpOf(n); const sel=S.ans[TWO.key]||[]; const hits=sel.filter(x=>TWO.ans.includes(x)).length;
+    const pts = n===TWO.a ? (hits>=1?1:0) : (hits>=2?1:0);
+    if(!sel.length) return {pts:0,st:"empty",type:"blank",msg:"No answer."};
+    if(pts) return {pts,st:"ok",msg:"Correct!"};
+    return {pts,st:"bad",type:sel.length<2&&n===TWO.b?"blank":"trap",msg:`The answers are <b>${TWO.ans[0]}</b> and <b>${TWO.ans[1]}</b> (in any order).`};
+  }
+}
+
+/* =====================================================================
+   BUILD PART VIEWS
+   ===================================================================== */
+function gapHTML(n,w){return `<span class="qn">${n}</span><input class="gap" data-q="${n}" id="g${n}" autocomplete="off" spellcheck="false" style="width:${w||190}px" aria-label="Question ${n}">`}
+function fbHTML(n){return `<div class="fb" id="fb${n}"></div>`}
+
+function buildP1(){return `
+ <div class="qblock">
+  <h3>Questions 1–10</h3>
+  <p class="instr">Complete the notes below. Write <b>ONE WORD</b> for each answer.</p>
+  <p class="note-ar ar">أكمل الملاحظات. اكتب كلمة واحدة لكل إجابة.</p>
+  <div class="notes"><h4>Easy Life Cleaning Services</h4>
+   <div class="nl"><b>Basic cleaning package offered</b></div>
+   <div class="nl">• Cleaning all surfaces</div>
+   <div class="nl">• Cleaning the ${gapHTML(1,150)} throughout the apartment</div>${fbHTML(1)}
+   <div class="nl">• Cleaning shower, sinks, toilet etc.</div>
+   <div class="nl" style="margin-top:12px"><b>Additional services agreed</b></div>
+   <div class="nl">• Every week</div>
+   <div class="nl sub">– Cleaning the ${gapHTML(2,150)}</div>${fbHTML(2)}
+   <div class="nl sub">– Ironing clothes: ${gapHTML(3,150)} only</div>${fbHTML(3)}
+   <div class="nl">• Every month</div>
+   <div class="nl sub">– Cleaning all the ${gapHTML(4,150)} from the inside</div>${fbHTML(4)}
+   <div class="nl sub">– Washing down the ${gapHTML(5,150)}</div>${fbHTML(5)}
+   <div class="nl" style="margin-top:12px"><b>Other possibilities</b></div>
+   <div class="nl">• They can organise a plumber or an ${gapHTML(6,170)} if necessary.</div>${fbHTML(6)}
+   <div class="nl">• A special cleaning service is available for customers who are allergic to ${gapHTML(7,140)}.</div>${fbHTML(7)}
+   <div class="nl" style="margin-top:12px"><b>Information on the cleaners</b></div>
+   <div class="nl">• Before being hired, all cleaners have a background check carried out by the ${gapHTML(8,150)}.</div>${fbHTML(8)}
+   <div class="nl">• References are required.</div>
+   <div class="nl">• All cleaners are given ${gapHTML(9,150)} for two weeks.</div>${fbHTML(9)}
+   <div class="nl">• Customers send a ${gapHTML(10,150)} after each visit.</div>${fbHTML(10)}
+   <div class="nl">• Usually, each customer has one regular cleaner.</div>
+  </div>
+ </div>`}
+
+function matchRows(nums,letters){return nums.map(n=>`<div class="mrow"><span class="qn">${n}</span><span class="loc">${Q[n].loc}</span>
+  <select class="msel" id="s${n}" data-q="${n}" aria-label="Question ${n}"><option value="">–</option>${letters.map(L=>`<option value="${L}">${L}</option>`).join("")}</select>${fbHTML(n)}</div>`).join("")}
+
+function buildP2(){return `
+ <div class="qblock">
+  <h3>Questions 11–14</h3>
+  <p class="instr">Choose the correct letter, <b>A, B or C</b>.</p>
+  <p class="note-ar ar">اختر الحرف الصحيح.</p>
+  ${mcqHTML(11)}${mcqHTML(12)}${mcqHTML(13)}${mcqHTML(14)}
+ </div>
+ <div class="qblock">
+  <h3>Questions 15–20</h3>
+  <p class="instr">Which way of reducing staff turnover was used in each of the following hotels? Write the correct letter, <b>A, B or C</b>, next to Questions 15–20.</p>
+  <p class="note-ar ar">ما الطريقة التي استخدمها كل فندق؟ يمكنك استخدام الحرف أكثر من مرة.</p>
+  <div class="box"><h4>Ways of reducing staff turnover</h4>${WAYS_OPTS.map((o,i)=>`<div><b>${"ABC"[i]}</b>${o}</div>`).join("")}</div>
+  <h4 style="text-align:center;margin:6px 0;color:var(--navy)">Hotels</h4>
+  ${matchRows([15,16,17,18,19,20],[..."ABC"])}
+ </div>`}
+
+function buildP3(){return `
+ <div class="qblock">
+  <h3>Questions 21 and 22</h3>
+  <p class="instr">Choose <b>TWO</b> letters, <b>A–E</b>.</p>
+  <p class="note-ar ar">اختر حرفين اثنين فقط.</p>
+  ${twoHTML(0)}
+ </div>
+ <div class="qblock">
+  <h3>Questions 23 and 24</h3>
+  <p class="instr">Choose <b>TWO</b> letters, <b>A–E</b>.</p>
+  <p class="note-ar ar">اختر حرفين اثنين فقط.</p>
+  ${twoHTML(1)}
+ </div>
+ <div class="qblock">
+  <h3>Questions 25–30</h3>
+  <p class="instr">What comment do the students make about the development of each of the following items of sporting equipment? Choose <b>SIX</b> answers from the box and write the correct letter, <b>A–H</b>, next to Questions 25–30.</p>
+  <p class="note-ar ar">ما التعليق الذي يقوله الطالبان عن تطوّر كل أداة رياضية؟ اختر ستة أحرف. هناك خياران لن تستخدمهما.</p>
+  <div class="box"><h4>Comments about the development of the equipment</h4>${EQUIP_OPTS.map((o,i)=>`<div><b>${"ABCDEFGH"[i]}</b>${o}</div>`).join("")}</div>
+  <h4 style="text-align:center;margin:6px 0;color:var(--navy)">Items of sporting equipment</h4>
+  ${matchRows([25,26,27,28,29,30],[..."ABCDEFGH"])}
+ </div>`}
+
+function buildP4(){return `
+ <div class="qblock">
+  <h3>Questions 31–40</h3>
+  <p class="instr">Complete the notes below. Write <b>ONE WORD ONLY</b> for each answer.</p>
+  <p class="note-ar ar">أكمل الملاحظات. اكتب كلمة واحدة فقط لكل إجابة.</p>
+  <div class="notes"><h4>Maple syrup</h4>
+   <div class="nl"><b>What is maple syrup?</b></div>
+   <div class="nl sub">• made from the sap of the maple tree</div>
+   <div class="nl sub">• colour described as ${gapHTML(31,150)}</div>${fbHTML(31)}
+   <div class="nl sub">• added to food or used in cooking</div>
+   <div class="nl sub">• very ${gapHTML(32,150)} compared to refined sugar</div>${fbHTML(32)}
+   <div class="nl" style="margin-top:12px"><b>The maple tree</b></div>
+   <div class="nl sub">• has many species</div>
+   <div class="nl sub">• needs sunny days and cool nights</div>
+   <div class="nl sub">• maple leaf has been on the Canadian flag since 1964</div>
+   <div class="nl sub">• best growing conditions and ${gapHTML(33,150)} are in Canada and North America</div>${fbHTML(33)}
+   <div class="nl" style="margin-top:12px"><b>Early maple sugar producers</b></div>
+   <div class="nl sub">• made holes in the tree trunks</div>
+   <div class="nl sub">• used hot ${gapHTML(34,150)} to heat the sap</div>${fbHTML(34)}
+   <div class="nl sub">• used tree bark to make containers for collection</div>
+   <div class="nl sub">• sweetened food and drink with sugar</div>
+   <h4 style="margin-top:16px">Today's maple syrup</h4>
+   <div class="nl"><b>The trees</b></div>
+   <div class="nl sub">• Tree trunks may not have the correct ${gapHTML(35,160)} until they have been growing for 40 years.</div>${fbHTML(35)}
+   <div class="nl sub">• The changing temperature and movement of water within the tree produces the sap.</div>
+   <div class="nl" style="margin-top:12px"><b>The production</b></div>
+   <div class="nl sub">• A tap is drilled into the trunk and a ${gapHTML(36,140)} carries the sap into a bucket.</div>${fbHTML(36)}
+   <div class="nl sub">• Large pans of sap called evaporators are heated by means of a ${gapHTML(37,140)}.</div>${fbHTML(37)}
+   <div class="nl sub">• A lot of ${gapHTML(38,140)} is produced during the evaporation process.</div>${fbHTML(38)}
+   <div class="nl sub">• ‘Sugar sand’ is removed because it makes the syrup look ${gapHTML(39,140)} and affects the taste.</div>${fbHTML(39)}
+   <div class="nl sub">• The syrup is ready for use.</div>
+   <div class="nl sub">• A huge quantity of sap is needed to make a ${gapHTML(40,140)} of maple syrup.</div>${fbHTML(40)}
+  </div>
+ </div>`}
+
+function mcqHTML(n){const q=Q[n];return `<div class="mcq" id="m${n}"><div class="stem"><span class="qn">${n}</span><span>${q.stem}</span></div>
+ ${q.opts.map((o,i)=>{const L="ABC"[i];return `<label class="opt" data-q="${n}" data-l="${L}"><input type="radio" name="q${n}" value="${L}"><span class="L">${L}</span><span>${o}</span></label>`}).join("")}
+ ${fbHTML(n)}</div>`}
+function twoHTML(gi){const G=TWOS[gi],q=Q[G.a];return `<div class="mcq" id="m${G.a}"><div class="stem"><span class="qn">${G.a}–${G.b}</span><span>${q.stem}</span></div>
+ ${q.opts.map((o,i)=>{const L="ABCDE"[i];return `<label class="opt" data-two="${gi}" data-l="${L}"><input type="checkbox" value="${L}"><span class="L">${L}</span><span>${o}</span></label>`}).join("")}
+ ${fbHTML(G.a)}</div>`}
+
+function playerHTML(p){return `<div class="player" id="pl${p}">
+  <button class="play" id="play${p}" aria-label="Play Part ${p}">▶</button>
+  <div class="eq" id="eq${p}"><b></b><b></b><b></b><b></b><b></b></div>
+  <div class="track"><div class="bar" id="bar${p}"><i id="fill${p}"></i></div><div class="time"><span id="cur${p}">0:00</span><span id="dur${p}">–:––</span></div></div>
+  <button class="small-btn" id="back${p}" title="Back 5 seconds">⏪ 5s</button>
+  <select class="speed" id="spd${p}" title="Speed"><option value="1">1×</option><option value="0.9">0.9×</option><option value="0.8">0.8×</option></select>
+  <div class="aerr" id="aerr${p}">⚠️ The recording could not be found. Make sure <code>audio/part${p}.mp3</code> is uploaded with this page, or choose the file here: <input type="file" accept="audio/*" id="afile${p}"></div>
+ </div>`}
+
+function buildParts(){
+  const builders={1:buildP1,2:buildP2,3:buildP3,4:buildP4};
+  for(const p of [1,2,3,4]){
+    const P=PARTS[p];
+    $("#v-p"+p).innerHTML=`
+     <div class="phead ${P.cls}"><h2>${P.title}</h2><p>${P.sub}</p><p class="note-ar ar">${P.ar}</p><div class="emo">${P.emo}</div></div>
+     ${playerHTML(p)}
+     <div class="tipbox">🎧 Like the real test, try to listen <b>once only</b>. Read the questions first. When the recording stops for a pause, use the time to read ahead.</div>
+     ${builders[p]()}
+     <div class="checkrow">
+       <button class="btn coral" data-check="${p}">✅ Check Part ${p}</button>
+       <button class="btn white" data-reset="${p}">↺ Try again</button>
+       ${p<4?`<button class="btn aqua" data-go="p${p+1}">Next: Part ${p+1} →</button>`:`<button class="btn sun" data-finish="1">🏁 Finish &amp; see my results</button>`}
+       <span class="pscore" id="ps${p}"></span>
+     </div>`;
+  }
+}
+
+/* =====================================================================
+   AUDIO
+   ===================================================================== */
+const audios={};
+function fmt(t){if(!isFinite(t))return"–:––";t=Math.floor(t);return Math.floor(t/60)+":"+String(t%60).padStart(2,"0")}
+function setupAudio(p){
+  const a=new Audio(); a.preload="metadata"; audios[p]=a;
+  const srcs=[`audio/part${p}.mp3`,`part${p}.mp3`]; let si=0;
+  const err=()=>{si++; if(si<srcs.length){a.src=srcs[si];a.load()} else {$("#aerr"+p).style.display="block"}};
+  a.addEventListener("error",err); a.src=srcs[0];
+  const btn=$("#play"+p);
+  btn.onclick=()=>{ clipStop=null; if(a.paused){Object.values(audios).forEach(x=>{if(x!==a)x.pause()});a.play().catch(()=>$("#aerr"+p).style.display="block")} else a.pause() };
+  a.addEventListener("play",()=>{btn.textContent="❚❚";btn.classList.add("playing");$("#eq"+p).classList.add("on")});
+  a.addEventListener("pause",()=>{btn.textContent="▶";btn.classList.remove("playing");$("#eq"+p).classList.remove("on")});
+  a.addEventListener("loadedmetadata",()=>$("#dur"+p).textContent=fmt(a.duration));
+  a.addEventListener("timeupdate",()=>{if(clipStop!==null&&a.currentTime>=clipStop){a.pause();clipStop=null}$("#cur"+p).textContent=fmt(a.currentTime);$("#fill"+p).style.width=(a.currentTime/a.duration*100||0)+"%"});
+  a.addEventListener("ended",()=>{toast("Part "+p+" recording finished. Check your answers!")});
+  $("#bar"+p).onclick=e=>{const r=e.currentTarget.getBoundingClientRect();if(a.duration)a.currentTime=(e.clientX-r.left)/r.width*a.duration};
+  $("#back"+p).onclick=()=>{a.currentTime=Math.max(0,a.currentTime-5)};
+  $("#spd"+p).onchange=e=>{a.playbackRate=+e.target.value};
+  $("#afile"+p).onchange=e=>{const f=e.target.files[0];if(f){a.src=URL.createObjectURL(f);$("#aerr"+p).style.display="none";toast("Recording loaded ✔")}};
+}
+
+/* =====================================================================
+   WARM-UP
+   ===================================================================== */
+let wPart=1;
+function buildWarm(){
+  $("#wtabs").innerHTML=[1,2,3,4].map(p=>`<button data-w="${p}" class="${p===wPart?"on":""}">${PARTS[p].emo} Part ${p}</button>`).join("");
+  const W=WARM[wPart];
+  let h=`<div class="words">${W.words.map(w=>`<div class="word"><div class="in"><div class="f"><b>${w[0]}</b><span>tap to flip ↻</span></div><div class="b"><span class="ar">${w[1]}</span><small>${w[2]}</small></div></div></div>`).join("")}</div>`;
+  if(W.tip) h+=`<div class="tipbox" style="margin-top:18px">${W.tip}</div>`;
+  if(W.predict.length){
+    h+=`<div class="predict card"><h3 style="margin-top:0">🔮 Predict the answer type</h3><p style="margin-top:0">Read the gap. What kind of word is missing?</p>`;
+    W.predict.forEach(([n,txt,right,choices,why])=>{
+      const k="p"+n, done=S.predict[k];
+      h+=`<div class="pq ${done?"done":""}" data-k="${k}"><span class="n">${n}</span><span class="txt">${txt}</span><span class="chips">${choices.map(c=>`<button class="chip ${done&&c===right?"right":""}" data-right="${c===right?1:0}">${c}</button>`).join("")}</span><div class="why">💡 ${why}</div></div>`});
+    h+=`</div>`;
+  }
+  h+=`<div class="checkrow" style="margin-top:16px"><button class="btn coral" data-go="p${wPart}">🎧 Go to Part ${wPart}</button>${wPart<4?`<button class="btn white" data-wnext="${wPart+1}">Next warm-up: Part ${wPart+1} →</button>`:""}</div>`;
+  $("#wbody").innerHTML=h;
+}
+document.addEventListener("click",e=>{
+  const w=e.target.closest(".word"); if(w){w.classList.toggle("flip");return}
+  const t=e.target.closest("[data-w]"); if(t){wPart=+t.dataset.w;buildWarm();return}
+  const wn=e.target.closest("[data-wnext]"); if(wn){wPart=+wn.dataset.wnext;buildWarm();window.scrollTo({top:0});return}
+  const c=e.target.closest(".chip"); if(c){
+    const row=c.closest(".pq"); if(row.classList.contains("done"))return;
+    if(c.dataset.right==="1"){c.classList.add("right");row.classList.add("done");S.predict[row.dataset.k]=1;burst(e.clientX,e.clientY,18)}
+    else{c.classList.add("wrong");setTimeout(()=>c.classList.remove("wrong"),500)}
+  }
+});
+
+/* =====================================================================
+   INPUT HANDLING
+   ===================================================================== */
+function bindInputs(){
+  $$(".gap").forEach(g=>{g.addEventListener("input",()=>{S.ans[g.dataset.q]=g.value;g.classList.remove("ok","bad","warn");updateDock()})});
+  $$(".msel").forEach(m=>{m.addEventListener("change",()=>{S.ans[m.dataset.q]=m.value;m.classList.remove("ok","bad");updateDock()})});
+  $$(".opt[data-q]").forEach(o=>o.addEventListener("click",ev=>{
+    ev.preventDefault(); const n=o.dataset.q; if(S.checked[Q[n].p])return;
+    S.ans[n]=o.dataset.l; renderMCQ(n); updateDock();
+  }));
+  $$(".opt[data-two]").forEach(o=>o.addEventListener("click",ev=>{
+    ev.preventDefault(); const TWO=TWOS[+o.dataset.two]; if(S.checked[TWO.part])return;
+    let sel=S.ans[TWO.key]||[]; const L=o.dataset.l;
+    if(sel.includes(L)) sel=sel.filter(x=>x!==L);
+    else { if(sel.length>=2){toast("Choose only TWO letters. Untick one first.");return} sel=[...sel,L] }
+    S.ans[TWO.key]=sel; renderTwo(); updateDock();
+  }));
+}
+function renderMCQ(n){$$(`.opt[data-q="${n}"]`).forEach(o=>{const on=S.ans[n]===o.dataset.l;o.classList.toggle("sel",on);o.querySelector("input").checked=on})}
+function renderTwo(){$$(".opt[data-two]").forEach(o=>{const sel=S.ans[TWOS[+o.dataset.two].key]||[];const on=sel.includes(o.dataset.l);o.classList.toggle("sel",on);o.querySelector("input").checked=on})}
+function fillInputs(){
+  for(const n in Q){const q=Q[n];
+    if(q.t==="gap"){const g=$("#g"+n);if(g)g.value=S.ans[n]||""}
+    else if(q.t==="match"){const m=$("#s"+n);if(m)m.value=S.ans[n]||""}
+    else if(q.t==="mcq")renderMCQ(n);
+  }
+  renderTwo();
+}
+
+/* =====================================================================
+   CHECKING
+   ===================================================================== */
+const PARTQ={1:[1,2,3,4,5,6,7,8,9,10],2:[11,12,13,14,15,16,17,18,19,20],3:[21,22,23,24,25,26,27,28,29,30],4:[31,32,33,34,35,36,37,38,39,40]};
+function fbBody(n,r,q){
+  const ok=r.st==="ok";
+  return `<div class="msg">${ok?"✅":r.st==="warn"?"🟠":"❌"} ${r.msg} ${!ok&&r.type?typeTag(r.type):""}</div>
+   ${r.why?`<div class="whynot">${r.why}</div>`:""}
+   <div class="ev">🎧 ${q.ev}</div>${q.trap&&!ok?`<div class="trap">⚠️ ${q.trap}</div>`:""}
+   ${!ok?`<div class="fbtools">${hearBtn(n)}</div>`:`<div class="fbtools">${hearBtn(n)}</div>`}`;
+}
+function checkPart(p,quiet){
+  S.checked[p]=true; let sc=0;
+  PARTQ[p].forEach(n=>{
+    const q=Q[n], r=markQ(n); sc+=r.pts;
+    if(q.t==="twohalf") return;
+    const fb=$("#fb"+n);
+    if(q.t==="gap"){
+      const g=$("#g"+n); g.classList.remove("ok","bad","warn"); g.classList.add(r.st==="empty"?"bad":r.st);
+      fb.className="fb show "+(r.st==="ok"?"okf":r.st==="warn"?"warnf":"badf"); fb.innerHTML=fbBody(n,r,q);
+    } else if(q.t==="match"){
+      const m=$("#s"+n); m.classList.remove("ok","bad"); m.classList.add(r.pts?"ok":"bad");
+      fb.className="fb show "+(r.pts?"okf":"badf"); fb.innerHTML=fbBody(n,r,q);
+    } else if(q.t==="mcq"){
+      $$(`.opt[data-q="${n}"]`).forEach(o=>{o.classList.remove("right","wrongsel");if(o.dataset.l===q.ans)o.classList.add("right");else if(S.ans[n]===o.dataset.l)o.classList.add("wrongsel")});
+      fb.className="fb show "+(r.st==="ok"?"okf":"badf"); fb.innerHTML=fbBody(n,r,q);
+    } else if(q.t==="two"){
+      const TWO=grpOf(n); const sel=S.ans[TWO.key]||[];
+      $$(`.opt[data-two="${TWOS.indexOf(TWO)}"]`).forEach(o=>{o.classList.remove("right","wrongsel");if(TWO.ans.includes(o.dataset.l))o.classList.add("right");else if(sel.includes(o.dataset.l))o.classList.add("wrongsel")});
+      const got=(markQ(TWO.a).pts+markQ(TWO.b).pts);
+      const wrongSel=sel.filter(x=>!TWO.ans.includes(x));
+      fb.className="fb show "+(got===2?"okf":got===1?"warnf":"badf");
+      fb.innerHTML=`<div class="msg">${got===2?"✅ Both correct! 2/2":got===1?"🟠 One correct: 1/2":"❌ 0/2"}. The answers are <b>${TWO.ans[0]}</b> and <b>${TWO.ans[1]}</b> (in any order). ${got<2?typeTag(sel.length<2?"blank":"trap"):""}</div>
+       ${wrongSel.map(L=>`<div class="whynot"><b>Why not ${L}?</b> ${WHY[TWO.a][L]}</div>`).join("")}${sel.length<2?`<div class="whynot">You chose ${sel.length} letter${sel.length===1?"":"s"}. Always choose <b>two</b>.</div>`:""}
+       <div class="ev">🎧 ${q.ev}</div>${got<2?`<div class="trap">⚠️ ${q.trap}</div>`:""}<div class="fbtools">${hearBtn(TWO.a)}</div>`;
+    }
+  });
+  $("#ps"+p).textContent=`Part ${p}: ${sc} / 10`;
+  updateDock(); updateNav();
+  if(!quiet){toast(`Part ${p}: ${sc}/10 ${sc>=8?"🌟 Excellent!":sc>=6?"👍 Good work!":"💪 Keep going!"}`); if(sc>=8) confetti(80);}
+  return sc;
+}
+function resetPart(p){
+  S.checked[p]=false;
+  PARTQ[p].forEach(n=>{delete S.ans[n]; if(Q[n].t==="gap"){const g=$("#g"+n);g.value="";g.classList.remove("ok","bad","warn")} const fb=$("#fb"+n);if(fb){fb.className="fb";fb.innerHTML=""}});
+  TWOS.forEach(g=>{if(p===g.part)delete S.ans[g.key]});
+  $$(`#v-p${p} .msel`).forEach(m=>{m.value="";m.classList.remove("ok","bad")});
+  $$(`#v-p${p} .opt`).forEach(o=>o.classList.remove("right","wrongsel","sel"));
+  fillInputs(); $("#ps"+p).textContent=""; updateDock(); updateNav();
+  const a=audios[p]; if(a){a.pause();a.currentTime=0}
+  toast("Part "+p+" cleared. Try again!");
+}
+
+/* =====================================================================
+   DOCK / NAV / PROGRESS
+   ===================================================================== */
+function answered(n){const q=Q[n];if(q.t==="gap")return !!norm(S.ans[n]);if(q.t==="mcq"||q.t==="match")return !!S.ans[n];const TWO=grpOf(n);const s=S.ans[TWO.key]||[];return n===TWO.a?s.length>=1:s.length>=2}
+function updateDock(){
+  let h="",cnt=0;
+  for(let n=1;n<=40;n++){
+    let cls=""; if(answered(n)){cls="ans";cnt++}
+    if(S.checked[Q[n].p]){const r=markQ(n);cls=r.st==="ok"?"ok":r.st==="warn"?"warn":"bad"}
+    h+=`<button class="d ${cls}" data-jump="${n}">${n}</button>`; if(n%10===0&&n<40)h+=`<span class="sep"></span>`;
+  }
+  h+=`<span class="cnt">${cnt}/40 answered</span>`;
+  $("#dock").innerHTML=h; $("#progBar").style.width=(cnt/40*100)+"%";
+}
+function updateNav(){$$("#nav button").forEach(b=>{const v=b.dataset.v;const m=/^p(\d)$/.exec(v);b.innerHTML=b.textContent.replace(" ✓","")+(m&&S.checked[m[1]]?' <span class="tick">✓</span>':"")})}
+function go(v){
+  curView=v; $$(".view").forEach(x=>x.classList.remove("on")); $("#v-"+v).classList.add("on");
+  $$("#nav button").forEach(b=>b.classList.toggle("on",b.dataset.v===v));
+  if(v==="res") renderResults(); if(v==="warm") buildWarm();
+  Object.entries(audios).forEach(([p,a])=>{if("p"+p!==v)a.pause()});
+  window.scrollTo({top:0,behavior:"smooth"});
+}
+document.addEventListener("click",e=>{
+  const g=e.target.closest("[data-go]"); if(g){go(g.dataset.go);return}
+  const n=e.target.closest("#nav button"); if(n){go(n.dataset.v);return}
+  const c=e.target.closest("[data-check]"); if(c){checkPart(+c.dataset.check);return}
+  const r=e.target.closest("[data-reset]"); if(r){resetPart(+r.dataset.reset);return}
+  const f=e.target.closest("[data-finish]"); if(f){finishAll();return}
+  const j=e.target.closest("[data-jump]"); if(j){const q=+j.dataset.jump;go("p"+Q[q].p);setTimeout(()=>{const el=$("#g"+q)||$("#s"+q)||$("#m"+(grpOf(q)&&grpOf(q).b===q?grpOf(q).a:q));if(el){el.scrollIntoView({behavior:"smooth",block:"center"});if(el.focus&&el.classList.contains("gap"))el.focus({preventScroll:true})}},350);return}
+});
+
+/* =====================================================================
+   RESULTS
+   ===================================================================== */
+const BANDS=[[39,9],[37,8.5],[35,8],[32,7.5],[30,7],[26,6.5],[23,6],[18,5.5],[16,5],[13,4.5],[10,4],[8,3.5],[6,3],[4,2.5],[2,2],[1,1],[0,0]];
+const bandOf=s=>BANDS.find(b=>s>=b[0])[1];
+function finishAll(){
+  const missing=[];for(let n=1;n<=40;n++)if(!answered(n))missing.push(n);
+  if(missing.length && !finishAll.warned){finishAll.warned=true;toast(`${missing.length} question(s) still empty (${missing.slice(0,6).join(", ")}${missing.length>6?"…":""}). Press Finish again to continue.`);setTimeout(()=>finishAll.warned=false,8000);return}
+  [1,2,3,4].forEach(p=>checkPart(p,true)); go("res");
+}
+function renderResults(){
+  const allChecked=[1,2,3,4].every(p=>S.checked[p]);
+  if(!allChecked){
+    const done=[1,2,3,4].filter(p=>S.checked[p]);
+    $("#resBody").innerHTML=`<div class="sec-title"><div class="ico">📊</div><h2>Results</h2></div>
+     <div class="card"><p style="font-size:20px">Your results appear when all four parts are checked.</p>
+     <p>Checked so far: ${done.length?done.map(p=>"Part "+p).join(", "):"none"}.</p>
+     <div class="checkrow"><button class="btn sun" data-finish="1">🏁 Check everything now</button><button class="btn white" data-go="p${[1,2,3,4].find(p=>!S.checked[p])}">Continue the test</button></div></div>`;
+    return;
+  }
+  let total=0; const perPart={},perType={};
+  for(let n=1;n<=40;n++){const r=markQ(n);total+=r.pts;const p=Q[n].p;perPart[p]=(perPart[p]||0)+r.pts;const t=TYPE_OF(n);perType[t]=perType[t]||[0,0];perType[t][0]+=r.pts;perType[t][1]++}
+  const band=bandOf(total), pct=total/40*100;
+  const colors=["#2d6a4f","#f77f00","#d62828","#8c1c13"];
+  const wrong=[];for(let n=1;n<=40;n++){const r=markQ(n);if(!r.pts)wrong.push(n)}
+  const weakT=Object.entries(perType).map(([k,v])=>[k,v[0]/v[1]]).sort((a,b)=>a[1]-b[1]);
+  const tips={
+   "Table completion":"Read the column headings: they tell you what kind of word each gap needs.",
+   "Matching":"Read all the options first. The questions come in the same order as the recording, and some options are not used.",
+   "Note completion":"Read the notes before you listen and predict the word type. Listen for synonyms of the words around each gap.",
+   "Multiple choice":"Underline key words in each question. Watch for traps: speakers often mention a wrong option first, then correct it.",
+   "Choose TWO letters":"Cross out each option as you hear it rejected. The correct two often use different words from the recording."};
+  $("#resBody").innerHTML=`
+   <div class="sec-title"><div class="ico">📊</div><h2>Your results</h2></div>
+   <div class="card"><div class="scorebig">
+     <div class="ring" style="background:conic-gradient(var(--coral) 0 ${pct*0.5}%,var(--sun) ${pct*0.5}% ${pct}%,#f6e6d0 ${pct}% 100%)"><div class="c"><div><b>${total}</b><br><span>out of 40</span></div></div></div>
+     <div><div style="font-weight:800;color:#6b5a48">Estimated band</div><div class="band">${band}</div>
+       <div style="font-size:18px;font-weight:700;margin-top:6px">${band>=7?"🌟 Outstanding listening!":band>=6?"🎉 You reached your Band 6 target!":band>=5.5?"👏 Very close to Band 6. Keep going!":"💪 Good effort. Review the traps below and try again."}</div>
+       <div style="margin-top:8px">${total>=23?'<span class="badge">🍁 Band 6 Explorer</span>':""}${perPart[4]>=8?'<span class="badge">🍯 Lecture Master</span>':""}${perPart[1]===10?'<span class="badge">🧽 Perfect Part 1</span>':""}${perType["Matching"][0]>=10?'<span class="badge">🎯 Match Master</span>':""}</div>
+     </div>
+   </div></div>
+   <div class="grid g2" style="margin-top:16px">
+     <div class="card bars"><h3 style="margin-top:0">By part</h3>
+       ${[1,2,3,4].map((p,i)=>`<div class="row"><span>${PARTS[p].emo} Part ${p}</span><div class="track2"><i style="width:${perPart[p]*10}%;background:${colors[i]}"></i></div><em>${perPart[p]}/10</em></div>`).join("")}
+     </div>
+     <div class="card bars"><h3 style="margin-top:0">By question type</h3>
+       ${Object.entries(perType).map(([k,v],i)=>`<div class="row"><span>${k}</span><div class="track2"><i style="width:${v[0]/v[1]*100}%;background:${colors[(i+1)%4]}"></i></div><em>${v[0]}/${v[1]}</em></div>`).join("")}
+     </div>
+   </div>
+   ${(()=>{const cnt={};for(let n=1;n<=40;n++){const r=markQ(n);if(r.pts)continue;const t=r.type||"other";cnt[t]=(cnt[t]||0)+1}
+     const ent=Object.entries(cnt).filter(e=>e[1]>0).sort((x,y)=>y[1]-x[1]);if(!ent.length)return "";
+     const mx=ent[0][1];const top=ent[0][0];
+     const parts=ent.map(([k,v])=>`${v} ${ETYPE[k][1].toLowerCase()}`);
+     return `<div class="card bars prof" style="margin-top:16px"><h3 style="margin-top:0">🔍 Your mistake profile</h3>
+      <p style="margin-top:0">You lost marks on: ${parts.join(" · ")}.</p>
+      ${ent.map(([k,v])=>`<div class="row"><span>${ETYPE[k][0]} ${ETYPE[k][1]}</span><div class="track2"><i style="width:${v/mx*100}%;background:${k==="trap"?"#d62828":k==="spelling"?"#f59e0b":k==="blank"?"#94a3b8":"#0ea5e9"}"></i></div><em>${v}</em></div>`).join("")}
+      <div class="tipbox" style="margin-bottom:0"><b>${ETYPE[top][0]} Biggest problem: ${ETYPE[top][1]}.</b> ${ETYPE[top][2]}</div>
+      <p class="note-ar ar">${({trap:"انتبه للفخاخ: المتحدث قد يذكر إجابة ثم يغيّرها.",spelling:"التهجئة الخاطئة تُحسب خطأ في الآيلتس.",incomplete:"إجابتك ناقصة، تأكد أنها تكمل الجملة.",repeat:"لا تكرر الكلمات الموجودة في السؤال.",plural:"انتبه للمفرد والجمع (s).",limit:"التزم بعدد الكلمات المسموح.",other:"اقرأ الأسئلة قبل الاستماع وحدد الكلمات المفتاحية.",blank:"لا تترك أي فراغ فارغاً."})[top]}</p></div>`})()}
+   <div class="grid g2" style="margin-top:16px">
+     <div class="card"><h3 style="margin-top:0">🧭 Next steps</h3><ul class="next">
+       ${total<40?`<li><b>Focus on:</b> ${weakT[0][0]}. ${tips[weakT[0][0]]}</li>`:""}
+       ${wrong.length?`<li><b>Review these questions:</b> ${wrong.map(n=>`<button class="small-btn" data-jump="${n}" style="margin:2px">${n}</button>`).join("")}<br><small>Each one shows the exact line from the recording and the trap.</small></li>`:"<li>🎉 No mistakes! Try listening again at 1× without pausing.</li>"}
+       <li>Listen to each part again <b>with the evidence lines open</b>. Can you hear the answer now?</li></ul>
+       <p class="note-ar ar">راجع الأسئلة الخاطئة واستمع مرة أخرى مع قراءة الجملة الدليل.</p>
+     </div>
+     <div class="card"><h3 style="margin-top:0">📏 IELTS Listening band table</h3>
+       <table class="bt"><tr><th>Score</th><th>Band</th><th>Score</th><th>Band</th></tr>
+       ${(()=>{const rows=[["39–40",9],["37–38",8.5],["35–36",8],["32–34",7.5],["30–31",7],["26–29",6.5],["23–25",6],["18–22",5.5],["16–17",5],["13–15",4.5]];let h="";for(let i=0;i<5;i++){const a=rows[i],b=rows[i+5];h+=`<tr><td class="${a[1]===band?"me":""}">${a[0]}</td><td class="${a[1]===band?"me":""}">${a[1]}</td><td class="${b[1]===band?"me":""}">${b[0]}</td><td class="${b[1]===band?"me":""}">${b[1]}</td></tr>`}return h})()}
+       </table></div>
+   </div>
+   <div class="sec-title"><div class="ico">🏅</div><h2>Your certificate</h2></div>
+   <div class="card" style="text-align:center"><p>Type your full name, then print or save the certificate as a PDF.</p>
+     <input class="namein" id="nameIn" placeholder="Your full name" value="${(S.name||"").replace(/"/g,"&quot;")}">
+     <button class="btn navy" id="printCert">🖨️ Print / Save as PDF</button></div>
+   <div class="cert" id="certPrint" style="margin-top:16px"><div class="cert-in">
+     <div style="font-size:46px">🍁</div>
+     <div style="letter-spacing:3px;font-weight:800;color:var(--ocean)">CERTIFICATE OF ACHIEVEMENT</div>
+     <h2>IELTS Listening 4 · Maple Woods</h2>
+     <div>This certifies that</div>
+     <div class="nm" id="certName">${S.name||"Your Name"}</div>
+     <div>completed a full IELTS Listening practice test (40 questions, four parts).</div>
+     <div class="meta"><div>Score<b>${total}/40</b></div><div>Estimated band<b>${band}</b></div><div>Date<b style="font-size:20px">${new Date().toLocaleDateString("en-GB",{day:"numeric",month:"long",year:"numeric"})}</b></div></div>
+     <div style="margin-top:22px;color:#6b5a48">LSC 0316 · New Batch 202620<br>Designed by: <b>Nazila Motahari</b></div>
+   </div></div>`;
+  $("#nameIn").oninput=e=>{S.name=e.target.value;$("#certName").textContent=S.name||"Your Name"};
+  $("#printCert").onclick=()=>{if(!S.name.trim()){toast("Please type your name first");$("#nameIn").focus();return}try{window.print()}catch(e){toast("Printing is blocked here. Open the GitHub page to print.")}};
+  if(band>=6) setTimeout(()=>confetti(220),300);
+}
+
+/* =====================================================================
+   SAVE / LOAD (JSON file)
+   ===================================================================== */
+$("#saveBtn").onclick=()=>{
+  const nm=S.name||"student";
+  const data={app:"IELTS-Listening-4-Maple-Woods",version:1,saved:new Date().toISOString(),state:S};
+  const blob=new Blob([JSON.stringify(data,null,1)],{type:"application/json"});
+  const a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download=`IELTS_Listening_4_${(nm||"student").replace(/[^\w\- ]/g,"").replace(/\s+/g,"_")}.json`;document.body.appendChild(a);a.click();a.remove();
+  toast("💾 Saved! Keep the file safe.");
+};
+$("#loadBtn").onclick=()=>$("#loadFile").click();
+$("#loadFile").onchange=e=>{
+  const f=e.target.files[0];if(!f)return;const rd=new FileReader();
+  rd.onload=()=>{try{const d=JSON.parse(rd.result);if(d.app!=="IELTS-Listening-4-Maple-Woods")throw 0;
+    Object.assign(S,{ans:{},checked:{1:false,2:false,3:false,4:false},name:"",predict:{}},d.state);
+    $$(".fb").forEach(x=>{x.className="fb";x.innerHTML=""});$$(".gap").forEach(g=>g.classList.remove("ok","bad","warn"));$$(".opt").forEach(o=>o.classList.remove("right","wrongsel"));
+    fillInputs();[1,2,3,4].forEach(p=>{$("#ps"+p).textContent="";if(S.checked[p])checkPart(p,true)});updateDock();updateNav();if(curView==="res")renderResults();if(curView==="warm")buildWarm();
+    toast("📂 Welcome back"+(S.name?", "+S.name:"")+"! Answers loaded.")}catch(err){toast("⚠️ That file is not from this app.")}};
+  rd.readAsText(f);e.target.value="";
+};
+
+/* =====================================================================
+   ARABIC TOGGLE, BUBBLES, CONFETTI
+   ===================================================================== */
+$("#arBtn").onclick=()=>{document.body.classList.toggle("showar");$("#arBtn").classList.toggle("on");toast(document.body.classList.contains("showar")?"Arabic help ON":"Arabic help OFF")};
+(function(){const b=$("#sky");
+ const C=["#ffd166","#f77f00","#d62828","#fcbf49","#e85d04","#9d0208"];
+ const leaf=c=>`<svg viewBox="0 0 40 40" width="100%" height="100%"><path fill="${c}" d="M20 2 l4 9 l7 -4 l-2 9 l9 1 l-6 6 l5 6 l-10 -1 l-1 10 h-2 l-1 -10 l-10 1 l5 -6 l-6 -6 l9 -1 l-2 -9 l7 4z"/></svg>`;
+ for(let i=0;i<16;i++){const d=document.createElement("div");d.className="leaf";const sz=18+Math.random()*26;d.style.cssText=`left:${Math.random()*100}%;width:${sz}px;height:${sz}px;animation-duration:${8+Math.random()*9}s;animation-delay:${-Math.random()*15}s`;d.innerHTML=leaf(C[i%C.length]);b.appendChild(d)}
+})();
+
+const cv=$("#confetti"),cx=cv.getContext("2d");let parts=[],raf=null;
+function size(){cv.width=innerWidth;cv.height=innerHeight}addEventListener("resize",size);size();
+const CC=["#d62828","#fcbf49","#f77f00","#52b788","#2d6a4f","#ffd166","#8c1c13"];
+function confetti(n){for(let i=0;i<n;i++)parts.push({x:Math.random()*cv.width,y:-20-Math.random()*cv.height*.4,vx:(Math.random()-.5)*4,vy:2+Math.random()*4,r:4+Math.random()*6,c:CC[i%CC.length],a:Math.random()*6,va:(Math.random()-.5)*.3,shape:Math.random()<.3?"o":"r"});if(!raf)loop()}
+function burst(x,y,n){for(let i=0;i<n;i++){const ang=Math.random()*Math.PI*2,sp=2+Math.random()*5;parts.push({x,y,vx:Math.cos(ang)*sp,vy:Math.sin(ang)*sp-2,r:3+Math.random()*4,c:CC[i%CC.length],a:0,va:.2,shape:"o"})}if(!raf)loop()}
+function loop(){cx.clearRect(0,0,cv.width,cv.height);parts.forEach(p=>{p.x+=p.vx;p.y+=p.vy;p.vy+=.06;p.a+=p.va;cx.save();cx.translate(p.x,p.y);cx.rotate(p.a);cx.fillStyle=p.c;if(p.shape==="o"){cx.beginPath();cx.arc(0,0,p.r*.6,0,7);cx.fill()}else cx.fillRect(-p.r/2,-p.r/4,p.r,p.r/2);cx.restore()});parts=parts.filter(p=>p.y<cv.height+30);if(parts.length)raf=requestAnimationFrame(loop);else{raf=null;cx.clearRect(0,0,cv.width,cv.height)}}
+
+/* =====================================================================
+   INIT
+   ===================================================================== */
+buildParts(); [1,2,3,4].forEach(setupAudio); bindInputs(); fillInputs(); updateDock(); buildWarm();
+window.addEventListener("beforeunload",e=>{if(Object.keys(S.ans).length){e.preventDefault();e.returnValue=""}});
+</script>
+</body>
+</html>
